@@ -1,275 +1,275 @@
 {
-  "fetched_at": "2026-11-29T04:03:41.144Z",
+  "fetched_at": "2026-11-30T04:37:45.148Z",
   "repos": [
-    {
-      "name": "Marvisak/VIctory",
-      "description": "An attempt at running GTA VI on PC",
-      "url": "https://github.com/Marvisak/VIctory",
-      "stars": 14184,
-      "forks": 2538,
-      "language": "Rust",
-      "updated_at": "2026-11-29T03:50:18Z"
-    },
     {
       "name": "trustno1-coder/VIctory-NVIDIA",
       "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
       "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "stars": 7239,
-      "forks": 2364,
+      "stars": 9686,
+      "forks": 2977,
       "language": "Rust",
-      "updated_at": "2026-11-29T04:03:10Z"
-    },
-    {
-      "name": "fxceless/victory-fork",
-      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
-      "url": "https://github.com/fxceless/victory-fork",
-      "stars": 3386,
-      "forks": 1010,
-      "language": "Rust",
-      "updated_at": "2026-11-29T01:53:20Z"
-    },
-    {
-      "name": "ProjectLeonida/mandy",
-      "description": "A continuation of Leonida, the Xbox > PC port interface for GTA VI",
-      "url": "https://github.com/ProjectLeonida/mandy",
-      "stars": 3306,
-      "forks": 710,
-      "language": "Python",
-      "updated_at": "2026-11-29T03:53:46Z"
+      "updated_at": "2026-11-30T04:37:17Z"
     },
     {
       "name": "alesha-pro/llm.asm",
       "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
       "url": "https://github.com/alesha-pro/llm.asm",
-      "stars": 3084,
-      "forks": 482,
-      "language": "Assembly",
-      "updated_at": "2026-11-29T04:02:08Z"
+      "stars": 3793,
+      "forks": 590,
+      "language": "Python",
+      "updated_at": "2026-11-30T04:36:27Z"
     },
     {
       "name": "nexu-io/opengame",
-      "description": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSeek, etc.) into a full-stack AI game studio. Build and publish 3D & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D games, playable ads & mini-games to WeChat, Douyin, TikTok, Telegram, itch.io, and more.",
       "url": "https://github.com/nexu-io/opengame",
-      "stars": 3033,
-      "forks": 463,
+      "stars": 3743,
+      "forks": 566,
       "language": "TypeScript",
-      "updated_at": "2026-11-29T03:55:04Z"
+      "updated_at": "2026-11-30T04:34:16Z"
     },
     {
       "name": "Reukix/Reloc",
-      "description": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
       "url": "https://github.com/Reukix/Reloc",
-      "stars": 2761,
-      "forks": 594,
+      "stars": 3544,
+      "forks": 767,
       "language": "Swift",
-      "updated_at": "2026-11-29T04:00:50Z"
+      "updated_at": "2026-11-30T04:36:44Z"
     },
     {
-      "name": "DeadInternetStudios/100x-engineer-skill",
-      "description": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code",
-      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
-      "stars": 1850,
-      "forks": 252,
-      "language": "JavaScript",
-      "updated_at": "2026-11-29T04:00:08Z"
-    },
-    {
-      "name": "Leaf82770/windows-mica-backdrop-customizer",
-      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
-      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-      "stars": 1800,
-      "forks": 0,
-      "language": "C#",
-      "updated_at": "2026-11-29T01:59:45Z"
-    },
-    {
-      "name": "quartzdev666/windows-pdf-editor",
-      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
-      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-      "stars": 1772,
-      "forks": 0,
-      "language": "Python",
-      "updated_at": "2026-11-28T20:46:28Z"
-    },
-    {
-      "name": "Codelab781/windows-clipboard-sync-manager",
-      "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
-      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
-      "stars": 1725,
-      "forks": 0,
-      "language": "C#",
-      "updated_at": "2026-11-28T20:15:03Z"
-    },
-    {
-      "name": "hollow-445/windows-keyboard-manager",
-      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
-      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-      "stars": 1665,
-      "forks": 0,
-      "language": "Haskell",
-      "updated_at": "2026-11-29T01:48:34Z"
-    },
-    {
-      "name": "Quill400/windows-image-viewer",
-      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
-      "url": "https://github.com/Quill400/windows-image-viewer",
-      "stars": 1620,
-      "forks": 0,
-      "language": "C++",
-      "updated_at": "2026-11-28T20:23:58Z"
-    },
-    {
-      "name": "ZigZagBoi1/ScarlettPort",
-      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
-      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
-      "stars": 1599,
-      "forks": 225,
+      "name": "fxceless/victory-fork",
+      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "url": "https://github.com/fxceless/victory-fork",
+      "stars": 3398,
+      "forks": 1014,
       "language": "Rust",
-      "updated_at": "2026-11-29T03:55:30Z"
-    },
-    {
-      "name": "riveran0226/windows-explorer-blur-mica",
-      "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
-      "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
-      "stars": 1559,
-      "forks": 0,
-      "language": "C++",
-      "updated_at": "2026-11-28T20:23:57Z"
-    },
-    {
-      "name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
-      "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
-      "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
-      "stars": 1551,
-      "forks": 0,
-      "language": "C++",
-      "updated_at": "2026-11-28T23:02:54Z"
-    },
-    {
-      "name": "flint63-code/gitdesk-windows",
-      "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
-      "url": "https://github.com/flint63-code/gitdesk-windows",
-      "stars": 1425,
-      "forks": 0,
-      "language": "C#",
-      "updated_at": "2026-11-29T02:44:38Z"
+      "updated_at": "2026-11-30T04:29:34Z"
     },
     {
       "name": "gary23w/f-ck_data_brokers",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "stars": 1424,
-      "forks": 156,
+      "stars": 2168,
+      "forks": 248,
       "language": "Python",
-      "updated_at": "2026-11-29T04:03:01Z"
+      "updated_at": "2026-11-30T04:36:29Z"
     },
     {
-      "name": "peak85-sketch/stardew-valley-mod-manager",
-      "description": "Free open-source Stardew Valley mod manager for Windows with SMAPI support, mod updates and custom profiles.",
-      "url": "https://github.com/peak85-sketch/stardew-valley-mod-manager",
-      "stars": 1411,
+      "name": "Leaf82770/windows-mica-backdrop-customizer",
+      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
+      "stars": 1863,
+      "forks": 1,
+      "language": "C#",
+      "updated_at": "2026-11-30T04:37:43Z"
+    },
+    {
+      "name": "quartzdev666/windows-pdf-editor",
+      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor",
+      "stars": 1828,
+      "forks": 0,
+      "language": "Python",
+      "updated_at": "2026-11-30T04:28:41Z"
+    },
+    {
+      "name": "Codelab781/windows-clipboard-sync-manager",
+      "description": "Free open-source clipboard manager for Windows with cross-device sync, clipboard history, and text, image & file sharing.",
+      "url": "https://github.com/Codelab781/windows-clipboard-sync-manager",
+      "stars": 1793,
       "forks": 0,
       "language": "C#",
-      "updated_at": "2026-11-28T20:23:55Z"
+      "updated_at": "2026-11-30T04:36:00Z"
     },
     {
-      "name": "umbradev315/ffmpeg-video-audio-converter",
-      "description": "Free open-source FFmpeg GUI for Windows to convert video and audio, batch process media, and analyze quality.",
-      "url": "https://github.com/umbradev315/ffmpeg-video-audio-converter",
-      "stars": 1328,
+      "name": "ZigZagBoi1/ScarlettPort",
+      "description": "Native PC port layer for an Xbox Series X|S title: the game's x64 code runs on your CPU and its RDNA2 GPU code is recompiled for your graphics card. Bring your own files.",
+      "url": "https://github.com/ZigZagBoi1/ScarlettPort",
+      "stars": 1740,
+      "forks": 240,
+      "language": "Rust",
+      "updated_at": "2026-11-30T04:35:50Z"
+    },
+    {
+      "name": "hollow-445/windows-keyboard-manager",
+      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
+      "url": "https://github.com/hollow-445/windows-keyboard-manager",
+      "stars": 1728,
+      "forks": 0,
+      "language": "Haskell",
+      "updated_at": "2026-11-30T04:36:19Z"
+    },
+    {
+      "name": "Quill400/windows-image-viewer",
+      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+      "url": "https://github.com/Quill400/windows-image-viewer",
+      "stars": 1682,
+      "forks": 0,
+      "language": "C++",
+      "updated_at": "2026-11-30T04:35:09Z"
+    },
+    {
+      "name": "riveran0226/windows-explorer-blur-mica",
+      "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
+      "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
+      "stars": 1631,
       "forks": 1,
-      "language": "Kotlin",
-      "updated_at": "2026-11-28T20:23:56Z"
+      "language": "C++",
+      "updated_at": "2026-11-30T04:34:09Z"
+    },
+    {
+      "name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
+      "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
+      "stars": 1614,
+      "forks": 1,
+      "language": "C++",
+      "updated_at": "2026-11-30T04:34:31Z"
+    },
+    {
+      "name": "flint63-code/gitdesk-windows",
+      "description": "Free open-source Git GUI client for Windows with visual commit history, branch management, SSH, Git LFS and more.",
+      "url": "https://github.com/flint63-code/gitdesk-windows",
+      "stars": 1498,
+      "forks": 1,
+      "language": "C#",
+      "updated_at": "2026-11-30T04:33:58Z"
     },
     {
       "name": "nocta1554/windows-video-downloader-gui",
       "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
       "url": "https://github.com/nocta1554/windows-video-downloader-gui",
-      "stars": 1323,
+      "stars": 1396,
       "forks": 1,
       "language": "C++",
-      "updated_at": "2026-11-29T02:32:20Z"
+      "updated_at": "2026-11-30T04:35:01Z"
     },
     {
       "name": "Loris-593/notebook-fan-control-windows",
       "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
       "url": "https://github.com/Loris-593/notebook-fan-control-windows",
-      "stars": 1285,
+      "stars": 1364,
       "forks": 0,
       "language": "C#",
-      "updated_at": "2026-11-28T20:23:57Z"
-    },
-    {
-      "name": "Umbra9179/clipboard-history-manager-windows",
-      "description": "Free open-source Windows clipboard manager with searchable history, image previews, tags, editing and backup.",
-      "url": "https://github.com/Umbra9179/clipboard-history-manager-windows",
-      "stars": 1274,
-      "forks": 1,
-      "language": "C#",
-      "updated_at": "2026-11-28T20:15:01Z"
+      "updated_at": "2026-11-30T04:34:20Z"
     },
     {
       "name": "Riven-639/windows-dwm-blur-glass-customizer",
       "description": "Free Windows 10 & 11 DWM customization tool for Aero, Acrylic, Mica, blur and transparent title bar effects.",
       "url": "https://github.com/Riven-639/windows-dwm-blur-glass-customizer",
-      "stars": 1240,
+      "stars": 1332,
       "forks": 0,
       "language": "C++",
-      "updated_at": "2026-11-28T20:23:57Z"
+      "updated_at": "2026-11-30T04:37:02Z"
     },
     {
-      "name": "solv4626/steam-achievement-manager-windows",
-      "description": "Free open-source Steam Achievement Manager for Windows to manage game achievements and edit Steam game statistics.",
-      "url": "https://github.com/solv4626/steam-achievement-manager-windows",
-      "stars": 1236,
-      "forks": 1,
+      "name": "sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "url": "https://github.com/sol1560/Captae",
+      "stars": 1268,
+      "forks": 162,
       "language": "Rust",
-      "updated_at": "2026-11-28T20:15:00Z"
-    },
-    {
-      "name": "Basil0879/steam-game-idler",
-      "description": "Free Steam idler for trading card farming, achievement management, playtime boosting and multi-account automation on Windows.",
-      "url": "https://github.com/Basil0879/steam-game-idler",
-      "stars": 1223,
-      "forks": 0,
-      "language": "TypeScript",
-      "updated_at": "2026-11-28T20:14:59Z"
-    },
-    {
-      "name": "zortos293/XSEmu",
-      "description": "Experimental Xbox Series X|S (GDK) title runner for Windows, built on the XCL translation layer: D3D12.X to D3D12, RDNA2 shaders to DXIL.",
-      "url": "https://github.com/zortos293/XSEmu",
-      "stars": 1191,
-      "forks": 92,
-      "language": "Rust",
-      "updated_at": "2026-11-29T03:58:01Z"
-    },
-    {
-      "name": "lsernau/grh-lean",
-      "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
-      "url": "https://github.com/lsernau/grh-lean",
-      "stars": 1153,
-      "forks": 133,
-      "language": "Lean",
-      "updated_at": "2026-11-29T03:58:24Z"
+      "updated_at": "2026-11-30T04:31:16Z"
     },
     {
       "name": "Ash793318/windows-hardware-monitor",
       "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
       "url": "https://github.com/Ash793318/windows-hardware-monitor",
-      "stars": 1150,
+      "stars": 1249,
       "forks": 0,
       "language": "C#",
-      "updated_at": "2026-11-28T23:53:35Z"
+      "updated_at": "2026-11-30T04:37:24Z"
     },
     {
       "name": "leaf7684/windows-modern-media-player",
       "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
       "url": "https://github.com/leaf7684/windows-modern-media-player",
-      "stars": 1136,
+      "stars": 1243,
       "forks": 0,
       "language": "C#",
-      "updated_at": "2026-11-28T20:23:58Z"
+      "updated_at": "2026-11-30T04:36:29Z"
+    },
+    {
+      "name": "Red2076-arch/waifu2x-image-upscaler-windows",
+      "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
+      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
+      "stars": 1216,
+      "forks": 0,
+      "language": "C++",
+      "updated_at": "2026-11-30T04:21:15Z"
+    },
+    {
+      "name": "DoubleGhosty/cool_fox",
+      "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
+      "url": "https://github.com/DoubleGhosty/cool_fox",
+      "stars": 1202,
+      "forks": 527,
+      "language": "Rust",
+      "updated_at": "2026-11-30T04:04:34Z"
+    },
+    {
+      "name": "lsernau/grh-lean",
+      "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
+      "url": "https://github.com/lsernau/grh-lean",
+      "stars": 1201,
+      "forks": 140,
+      "language": "Lean",
+      "updated_at": "2026-11-30T04:19:57Z"
+    },
+    {
+      "name": "beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "stars": 1017,
+      "forks": 23,
+      "language": "Rust",
+      "updated_at": "2026-11-30T04:27:48Z"
+    },
+    {
+      "name": "ZiZc3/VI-Patch",
+      "description": "VI patches for PS5",
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "stars": 888,
+      "forks": 31,
+      "language": "C",
+      "updated_at": "2026-11-30T04:37:35Z"
+    },
+    {
+      "name": "linjiejim/ohmwork",
+      "description": "交互式电子电路学堂：用可以动手拨弄的仿真学电路",
+      "url": "https://github.com/linjiejim/ohmwork",
+      "stars": 885,
+      "forks": 70,
+      "language": "TypeScript",
+      "updated_at": "2026-11-30T04:35:14Z"
+    },
+    {
+      "name": "dazacode/vilauncher",
+      "description": "VILauncher by the VIPortLive team: install, update and play community game projects. You bring your own game build.",
+      "url": "https://github.com/dazacode/vilauncher",
+      "stars": 811,
+      "forks": 91,
+      "language": "Rust",
+      "updated_at": "2026-11-30T03:22:13Z"
+    },
+    {
+      "name": "chunkbuffer/gemma-3-local-ai-win64",
+      "description": "Gemma 3 — Standalone Windows 10/11 (x64) local CUDA 12.8 / FP8 / GGUF inference runner and portable WebUI workspace (v3.6.3).",
+      "url": "https://github.com/chunkbuffer/gemma-3-local-ai-win64",
+      "stars": 793,
+      "forks": 0,
+      "language": "Python",
+      "updated_at": "2026-11-30T03:01:36Z"
+    },
+    {
+      "name": "sparktart87/localsend-pro",
+      "description": "LocalSend — Standalone Windows 10/11 (x64) portable workspace, configuration profile, and setup package (v2.0.6).",
+      "url": "https://github.com/sparktart87/localsend-pro",
+      "stars": 727,
+      "forks": 0,
+      "language": "Python",
+      "updated_at": "2026-11-30T04:24:26Z"
     }
   ]
 }
