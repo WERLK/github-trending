@@ -1,275 +1,275 @@
 {
-  "fetched_at": "2026-12-01T12:26:48.321Z",
+  "fetched_at": "2026-12-02T18:40:35.184Z",
   "repos": [
     {
-      "name": "trustno1-coder/VIctory-NVIDIA",
-      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS frame generation 2x-6x, an F1 settings menu and F3 stats panel, open water without dark blocks. Built on many repos combined into one. No game files or NVIDIA files included.",
-      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-      "stars": 11224,
-      "forks": 3315,
+      "name": "QuixiAI/nvdriver",
+      "description": null,
+      "url": "https://github.com/QuixiAI/nvdriver",
+      "stars": 5396,
+      "forks": 703,
       "language": "Rust",
-      "updated_at": "2026-12-01T12:26:02Z"
-    },
-    {
-      "name": "alesha-pro/llm.asm",
-      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.",
-      "url": "https://github.com/alesha-pro/llm.asm",
-      "stars": 4419,
-      "forks": 682,
-      "language": "Assembly",
-      "updated_at": "2026-12-01T12:26:12Z"
-    },
-    {
-      "name": "nexu-io/opengame",
-      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ viral games to remix. Publish 3D & mini-games to TapTap, WeChat, Douyin, Telegram & itch.io, and playable ads to 9 networks (AppLovin, Meta, TikTok & more).",
-      "url": "https://github.com/nexu-io/opengame",
-      "stars": 4389,
-      "forks": 672,
-      "language": "TypeScript",
-      "updated_at": "2026-12-01T12:26:39Z"
-    },
-    {
-      "name": "Reukix/Reloc",
-      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
-      "url": "https://github.com/Reukix/Reloc",
-      "stars": 4378,
-      "forks": 1201,
-      "language": "Swift",
-      "updated_at": "2026-12-01T12:24:28Z"
+      "updated_at": "2026-12-02T18:40:28Z"
     },
     {
       "name": "gary23w/f-ck_data_brokers",
       "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf.",
       "url": "https://github.com/gary23w/f-ck_data_brokers",
-      "stars": 3436,
-      "forks": 348,
+      "stars": 3993,
+      "forks": 388,
       "language": "Python",
-      "updated_at": "2026-12-01T12:16:36Z"
-    },
-    {
-      "name": "QuixiAI/nvdriver",
-      "description": null,
-      "url": "https://github.com/QuixiAI/nvdriver",
-      "stars": 2697,
-      "forks": 262,
-      "language": "Rust",
-      "updated_at": "2026-12-01T12:25:57Z"
+      "updated_at": "2026-12-02T18:40:27Z"
     },
     {
       "name": "readmet3xt-lab/foxhound",
-      "description": "Xbox Series compatibility-layer fork tuned for NVIDIA RTX: DLSS Super Resolution and Frame Generation, native 1440p on the Series X profile, fewer stalls. Bring your own copy of the title.",
+      "description": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/DXIL, plus the console's memory, file, audio and input APIs. Developed and tested against one title so far; contains no game files.",
       "url": "https://github.com/readmet3xt-lab/foxhound",
-      "stars": 2246,
-      "forks": 330,
+      "stars": 3199,
+      "forks": 482,
       "language": "Rust",
-      "updated_at": "2026-12-01T12:21:23Z"
-    },
-    {
-      "name": "Leaf82770/windows-mica-backdrop-customizer",
-      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
-      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-      "stars": 2137,
-      "forks": 1,
-      "language": "C#",
-      "updated_at": "2026-12-01T11:50:12Z"
-    },
-    {
-      "name": "quartzdev666/windows-pdf-editor",
-      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface.",
-      "url": "https://github.com/quartzdev666/windows-pdf-editor",
-      "stars": 2116,
-      "forks": 1,
-      "language": "Python",
-      "updated_at": "2026-12-01T11:50:11Z"
-    },
-    {
-      "name": "hollow-445/windows-keyboard-manager",
-      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold actions.",
-      "url": "https://github.com/hollow-445/windows-keyboard-manager",
-      "stars": 2036,
-      "forks": 1,
-      "language": "Haskell",
-      "updated_at": "2026-12-01T11:40:13Z"
-    },
-    {
-      "name": "Quill400/windows-image-viewer",
-      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
-      "url": "https://github.com/Quill400/windows-image-viewer",
-      "stars": 2017,
-      "forks": 2,
-      "language": "C++",
-      "updated_at": "2026-12-01T12:00:14Z"
-    },
-    {
-      "name": "mist-8659/windows-mouse-keyboard-sharing-kvm",
-      "description": "Free open-source KVM software to share one keyboard and mouse across multiple Windows, macOS and Linux computers.",
-      "url": "https://github.com/mist-8659/windows-mouse-keyboard-sharing-kvm",
-      "stars": 1985,
-      "forks": 2,
-      "language": "C++",
-      "updated_at": "2026-12-01T12:00:13Z"
-    },
-    {
-      "name": "riveran0226/windows-explorer-blur-mica",
-      "description": "Free Windows 10 & 11 Explorer customization tool for Acrylic, Mica, transparency and background blur effects.",
-      "url": "https://github.com/riveran0226/windows-explorer-blur-mica",
-      "stars": 1950,
-      "forks": 2,
-      "language": "C++",
-      "updated_at": "2026-12-01T11:40:13Z"
-    },
-    {
-      "name": "nocta1554/windows-video-downloader-gui",
-      "description": "Free open-source Windows video downloader GUI for YouTube and 1,000+ websites, powered by yt-dlp.",
-      "url": "https://github.com/nocta1554/windows-video-downloader-gui",
-      "stars": 1787,
-      "forks": 2,
-      "language": "C++",
-      "updated_at": "2026-12-01T10:20:11Z"
-    },
-    {
-      "name": "Loris-593/notebook-fan-control-windows",
-      "description": "Free open-source Windows laptop fan control software with custom cooling profiles and notebook temperature management.",
-      "url": "https://github.com/Loris-593/notebook-fan-control-windows",
-      "stars": 1780,
-      "forks": 1,
-      "language": "C#",
-      "updated_at": "2026-12-01T12:00:13Z"
-    },
-    {
-      "name": "leaf7684/windows-modern-media-player",
-      "description": "Free open-source Windows media player with VLC playback, video streaming, subtitles and picture-in-picture.",
-      "url": "https://github.com/leaf7684/windows-modern-media-player",
-      "stars": 1695,
-      "forks": 0,
-      "language": "C#",
-      "updated_at": "2026-12-01T12:00:14Z"
-    },
-    {
-      "name": "Red2076-arch/waifu2x-image-upscaler-windows",
-      "description": "Free AI image upscaler and photo denoiser for Windows powered by Vulkan GPU acceleration and ncnn neural networks.",
-      "url": "https://github.com/Red2076-arch/waifu2x-image-upscaler-windows",
-      "stars": 1686,
-      "forks": 2,
-      "language": "C++",
-      "updated_at": "2026-12-01T11:50:12Z"
-    },
-    {
-      "name": "Ash793318/windows-hardware-monitor",
-      "description": "Free open-source Windows hardware monitoring app for CPU, GPU, RAM, SSD temperatures, fan speeds and system performance.",
-      "url": "https://github.com/Ash793318/windows-hardware-monitor",
-      "stars": 1681,
-      "forks": 0,
-      "language": "C#",
-      "updated_at": "2026-12-01T11:50:12Z"
+      "updated_at": "2026-12-02T18:35:12Z"
     },
     {
       "name": "sol1560/Captae",
       "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
       "url": "https://github.com/sol1560/Captae",
-      "stars": 1615,
-      "forks": 208,
+      "stars": 1767,
+      "forks": 224,
       "language": "Rust",
-      "updated_at": "2026-12-01T12:16:49Z"
-    },
-    {
-      "name": "beautifulrem/tdl-next",
-      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
-      "url": "https://github.com/beautifulrem/tdl-next",
-      "stars": 1399,
-      "forks": 27,
-      "language": "Rust",
-      "updated_at": "2026-12-01T12:26:44Z"
+      "updated_at": "2026-12-02T17:37:02Z"
     },
     {
       "name": "Nwflower/Reims-Go",
       "description": "Portable GPU-accelerated macOS VM launcher for Windows. 在X86 Windows 平台上运行带图形加速的 macOS 虚拟机",
       "url": "https://github.com/Nwflower/Reims-Go",
-      "stars": 1287,
-      "forks": 120,
+      "stars": 1747,
+      "forks": 160,
       "language": "Go",
-      "updated_at": "2026-12-01T12:26:33Z"
+      "updated_at": "2026-12-02T18:24:54Z"
     },
     {
-      "name": "lsernau/grh-lean",
-      "description": "A short Lean 4 proof of the Generalized Riemann Hypothesis",
-      "url": "https://github.com/lsernau/grh-lean",
-      "stars": 1251,
-      "forks": 149,
-      "language": "Lean",
-      "updated_at": "2026-12-01T12:18:17Z"
+      "name": "beautifulrem/tdl-next",
+      "description": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI.",
+      "url": "https://github.com/beautifulrem/tdl-next",
+      "stars": 1727,
+      "forks": 34,
+      "language": "Rust",
+      "updated_at": "2026-12-02T18:36:58Z"
+    },
+    {
+      "name": "lobomfz/VIctory-xmem",
+      "description": null,
+      "url": "https://github.com/lobomfz/VIctory-xmem",
+      "stars": 1438,
+      "forks": 315,
+      "language": "Rust",
+      "updated_at": "2026-12-02T18:38:16Z"
     },
     {
       "name": "DoubleGhosty/cool_fox",
       "description": "cool_fox: Leading CGBJ runtime continuation for GTA VI PC - Pareto residency, Wine/Vulkan fixes, FPS unlock, Port 5 CBV",
       "url": "https://github.com/DoubleGhosty/cool_fox",
-      "stars": 1229,
-      "forks": 537,
+      "stars": 1270,
+      "forks": 525,
       "language": "Rust",
-      "updated_at": "2026-12-01T12:20:19Z"
+      "updated_at": "2026-12-02T18:32:20Z"
     },
     {
-      "name": "Kite725/doom-engine-windows",
-      "description": "Free open-source DOOM engine port for Windows with OpenGL, Vulkan rendering, advanced modding and scripting support.",
-      "url": "https://github.com/Kite725/doom-engine-windows",
-      "stars": 1197,
-      "forks": 1,
-      "language": "C++",
-      "updated_at": "2026-12-01T12:25:36Z"
+      "name": "Wangdev0/ebti",
+      "description": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can recompute.",
+      "url": "https://github.com/Wangdev0/ebti",
+      "stars": 1161,
+      "forks": 132,
+      "language": "TypeScript",
+      "updated_at": "2026-12-02T18:03:41Z"
     },
     {
-      "name": "Forge2104/subnautica-multiplayer-mod",
-      "description": "Free open-source Subnautica multiplayer mod for cooperative underwater exploration, shared bases, vehicles and survival on Windows.",
-      "url": "https://github.com/Forge2104/subnautica-multiplayer-mod",
-      "stars": 1180,
-      "forks": 0,
-      "language": "C#",
-      "updated_at": "2026-12-01T12:24:24Z"
+      "name": "gokayfem/glsl-studies",
+      "description": "454 procedural graphics studies in GLSL ES 3.00 for WebGL2, from woven cloth and animal fur to glacial terrain and atmospheric optics. Each study includes shader source and a rendered preview.",
+      "url": "https://github.com/gokayfem/glsl-studies",
+      "stars": 1108,
+      "forks": 109,
+      "language": "GLSL",
+      "updated_at": "2026-12-02T17:15:27Z"
     },
     {
-      "name": "Ivory-73/cyberpunk-2077-modding-framework",
-      "description": "Free Cyberpunk 2077 modding framework for Windows with Lua scripting, developer console, mod tools and game customization.",
-      "url": "https://github.com/Ivory-73/cyberpunk-2077-modding-framework",
-      "stars": 1177,
-      "forks": 1,
-      "language": "C++",
-      "updated_at": "2026-12-01T12:26:13Z"
+      "name": "ZiZc3/VI-Patch",
+      "description": "VI patches for PS5",
+      "url": "https://github.com/ZiZc3/VI-Patch",
+      "stars": 1092,
+      "forks": 40,
+      "language": "C",
+      "updated_at": "2026-12-02T18:23:59Z"
     },
     {
-      "name": "wispbyte-28/mesh-network-vpn-windows",
-      "description": "Free open-source Windows mesh VPN for secure peer-to-peer networking, virtual LANs and private SD-WAN connectivity.",
-      "url": "https://github.com/wispbyte-28/mesh-network-vpn-windows",
-      "stars": 1171,
-      "forks": 1,
-      "language": "C++",
-      "updated_at": "2026-12-01T12:23:32Z"
+      "name": "eikkapine/jaxe",
+      "description": "jaxe: Xbox Series compatibility layer, tuned for stable frame pacing. GPL-3.0.",
+      "url": "https://github.com/eikkapine/jaxe",
+      "stars": 971,
+      "forks": 150,
+      "language": "Rust",
+      "updated_at": "2026-12-02T18:27:16Z"
     },
     {
-      "name": "peak21/openttd-transport-tycoon-simulation",
-      "description": "Free open-source transport tycoon and business simulation game for Windows with trains, road vehicles, ships and aircraft.",
-      "url": "https://github.com/peak21/openttd-transport-tycoon-simulation",
-      "stars": 1170,
-      "forks": 1,
-      "language": "C++",
-      "updated_at": "2026-12-01T12:26:41Z"
+      "name": "EchoStretch/kstuff-ng",
+      "description": null,
+      "url": "https://github.com/EchoStretch/kstuff-ng",
+      "stars": 954,
+      "forks": 37,
+      "language": "C",
+      "updated_at": "2026-12-02T18:30:42Z"
     },
     {
-      "name": "rowanbyte83/windows-volume-mixer",
-      "description": "Free Windows volume mixer to control app audio, manage playback devices, and customize sound settings.",
-      "url": "https://github.com/rowanbyte83/windows-volume-mixer",
-      "stars": 1168,
-      "forks": 0,
-      "language": "C#",
-      "updated_at": "2026-12-01T12:26:17Z"
+      "name": "dazacode/vilauncher",
+      "description": "VILauncher: install, update and play community game projects. You bring your own game build.",
+      "url": "https://github.com/dazacode/vilauncher",
+      "stars": 923,
+      "forks": 95,
+      "language": "Rust",
+      "updated_at": "2026-12-02T18:07:22Z"
     },
     {
-      "name": "elkar84/openxcom-windows-strategy-game",
-      "description": "Free open-source X-COM UFO Defense and Terror from the Deep remake with turn-based combat, tactical missions and mod support.",
-      "url": "https://github.com/elkar84/openxcom-windows-strategy-game",
-      "stars": 1168,
-      "forks": 2,
-      "language": "C++",
-      "updated_at": "2026-12-01T12:25:28Z"
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
+      "stars": 777,
+      "forks": 173,
+      "language": "HTML",
+      "updated_at": "2026-12-02T18:37:55Z"
+    },
+    {
+      "name": "wespreadjam/openaeo",
+      "description": null,
+      "url": "https://github.com/wespreadjam/openaeo",
+      "stars": 754,
+      "forks": 81,
+      "language": "Python",
+      "updated_at": "2026-12-02T18:04:59Z"
+    },
+    {
+      "name": "antfu/img-auto-parallax",
+      "description": "An <img> drop-in WebComponent that brings any photo to life with depth and parallax effects, right on the device.",
+      "url": "https://github.com/antfu/img-auto-parallax",
+      "stars": 731,
+      "forks": 23,
+      "language": "TypeScript",
+      "updated_at": "2026-12-02T18:35:50Z"
+    },
+    {
+      "name": "sherwinvishesh/clara",
+      "description": "Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.",
+      "url": "https://github.com/sherwinvishesh/clara",
+      "stars": 731,
+      "forks": 149,
+      "language": "TypeScript",
+      "updated_at": "2026-12-02T18:37:52Z"
+    },
+    {
+      "name": "HSgod/ps5-fpsunlocker-gta6",
+      "description": "Unlock FPS, enable FrameGen and fix Weather on Vice City for jailbroken PS5, better than ever before [.elf]",
+      "url": "https://github.com/HSgod/ps5-fpsunlocker-gta6",
+      "stars": 689,
+      "forks": 36,
+      "language": "C",
+      "updated_at": "2026-12-02T18:35:21Z"
+    },
+    {
+      "name": "stonemillkeystone33/nsp-box-emulator-x64",
+      "description": "NSP Box, NSP Box Download Free Windows x64, NSP Box Pro Portable Studio Setup, Nsp Box Emulator",
+      "url": "https://github.com/stonemillkeystone33/nsp-box-emulator-x64",
+      "stars": 658,
+      "forks": 12,
+      "language": "Python",
+      "updated_at": "2026-12-02T14:55:06Z"
+    },
+    {
+      "name": "oatraven/pro-tools-audio-x64",
+      "description": "Pro Tools Audio, Pro Tools Audio Windows, Pro Tools Audio, Pro Tools",
+      "url": "https://github.com/oatraven/pro-tools-audio-x64",
+      "stars": 653,
+      "forks": 17,
+      "language": "Python",
+      "updated_at": "2026-12-02T16:16:20Z"
+    },
+    {
+      "name": "Robbyant/lingbot-map-v2",
+      "description": "LingBot-Map 2.0: Reconsolidatable Streaming 3D Reconstruction",
+      "url": "https://github.com/Robbyant/lingbot-map-v2",
+      "stars": 635,
+      "forks": 25,
+      "language": "Python",
+      "updated_at": "2026-12-02T18:33:39Z"
+    },
+    {
+      "name": "AttilaHuff/roblox-executor-x64",
+      "description": "Roblox Executor, Roblox Roblox Executor PC, Roblox Keyless Luau Executor Cheat Hack, Roblox Executor Download",
+      "url": "https://github.com/AttilaHuff/roblox-executor-x64",
+      "stars": 622,
+      "forks": 12,
+      "language": "Lua",
+      "updated_at": "2026-12-02T09:21:48Z"
+    },
+    {
+      "name": "Root0ne/gguf-radar",
+      "description": "Checks LLM model files for hidden malware and poisoned chat templates without running them, and builds clean copies of GGUF files.",
+      "url": "https://github.com/Root0ne/gguf-radar",
+      "stars": 617,
+      "forks": 63,
+      "language": "Python",
+      "updated_at": "2026-12-02T18:23:43Z"
+    },
+    {
+      "name": "Fanch-hui/agy-lab",
+      "description": "将你的GPT订阅、第三方模型接入agy    Isolated local experiment harness for Antigravity on macOS (Apple Silicon and Intel), Windows x64, and Linux x64 with native third-party OpenAI-compatible models, ChatGPT subscription sign-in, multi-account switching, and optional Chinese UI integration.",
+      "url": "https://github.com/Fanch-hui/agy-lab",
+      "stars": 596,
+      "forks": 41,
+      "language": "JavaScript",
+      "updated_at": "2026-12-02T18:01:33Z"
+    },
+    {
+      "name": "egretprairie62787/solana-bot-cli",
+      "description": "Solana Bot Cli, Solana Bot Cli Windows, Solana Bot Cli, Solana",
+      "url": "https://github.com/egretprairie62787/solana-bot-cli",
+      "stars": 581,
+      "forks": 13,
+      "language": "TypeScript",
+      "updated_at": "2026-12-02T14:54:45Z"
+    },
+    {
+      "name": "tantivyassembly/american-truck-simulator-companion-x64",
+      "description": "American Truck Simulator Companion, American Truck Simulator Companion Windows, American Truck Simulator Companion, American Truck Simulator",
+      "url": "https://github.com/tantivyassembly/american-truck-simulator-companion-x64",
+      "stars": 566,
+      "forks": 17,
+      "language": "Python",
+      "updated_at": "2026-12-02T14:54:55Z"
+    },
+    {
+      "name": "douglas3554/uniswap-v4-mev-bot",
+      "description": "Uniswap V4 Mev Bot, Uniswap V4 Mev Bot Windows, Uniswap V4 Mev Bot, Uniswap V4 MEV Bot",
+      "url": "https://github.com/douglas3554/uniswap-v4-mev-bot",
+      "stars": 566,
+      "forks": 11,
+      "language": "TypeScript",
+      "updated_at": "2026-12-02T09:21:42Z"
+    },
+    {
+      "name": "0x1A6C1A9Y/focus-clock",
+      "description": "Un minuteur web minimal pour se concentrer, faire une pause et avancer une chose à la fois.",
+      "url": "https://github.com/0x1A6C1A9Y/focus-clock",
+      "stars": 558,
+      "forks": 3,
+      "language": "HTML",
+      "updated_at": "2026-12-02T16:01:31Z"
+    },
+    {
+      "name": "ReTerryDavis/ReVIctory",
+      "description": null,
+      "url": "https://github.com/ReTerryDavis/ReVIctory",
+      "stars": 552,
+      "forks": 112,
+      "language": "Rust",
+      "updated_at": "2026-12-02T18:39:24Z"
     }
   ]
 }
