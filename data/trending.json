@@ -1,275 +1,275 @@
 {
-  "fetched_at": "2026-12-08T08:44:02.499Z",
+  "fetched_at": "2026-12-09T08:04:35.089Z",
   "repos": [
-    {
-      "name": "wrong-nebula/sculta",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "url": "https://github.com/wrong-nebula/sculta",
-      "stars": 13244,
-      "forks": 1071,
-      "language": "Rust",
-      "updated_at": "2026-12-08T08:43:18Z"
-    },
     {
       "name": "larpcity/larp",
       "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
       "url": "https://github.com/larpcity/larp",
-      "stars": 10166,
-      "forks": 1755,
+      "stars": 12764,
+      "forks": 2086,
       "language": "HLSL",
-      "updated_at": "2026-12-08T08:43:52Z"
-    },
-    {
-      "name": "mxhm11cr/WSM",
-      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
-      "url": "https://github.com/mxhm11cr/WSM",
-      "stars": 5305,
-      "forks": 338,
-      "language": "C++",
-      "updated_at": "2026-12-08T08:43:15Z"
+      "updated_at": "2026-12-09T08:04:21Z"
     },
     {
       "name": "HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": 3020,
-      "forks": 305,
+      "stars": 3775,
+      "forks": 398,
       "language": "JavaScript",
-      "updated_at": "2026-12-08T08:43:12Z"
+      "updated_at": "2026-12-09T08:03:51Z"
     },
     {
       "name": "MiniMax-AI/MFlashKV",
       "description": null,
       "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "stars": 2006,
-      "forks": 163,
-      "language": "C++",
-      "updated_at": "2026-12-08T08:43:36Z"
-    },
-    {
-      "name": "luka0x12/Lyra",
-      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT, and inference pipeline.",
-      "url": "https://github.com/luka0x12/Lyra",
-      "stars": 1843,
+      "stars": 2480,
       "forks": 219,
-      "language": "Python",
-      "updated_at": "2026-12-08T07:46:19Z"
+      "language": "C++",
+      "updated_at": "2026-12-09T08:04:14Z"
     },
     {
       "name": "xikhar/pixelcore",
       "description": "An Agent Skill for making pixel art games and animations",
       "url": "https://github.com/xikhar/pixelcore",
-      "stars": 1668,
-      "forks": 150,
+      "stars": 2087,
+      "forks": 178,
       "language": "JavaScript",
-      "updated_at": "2026-12-08T08:42:04Z"
+      "updated_at": "2026-12-09T08:04:18Z"
     },
     {
-      "name": "google-deepmind/formal-papers",
-      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
-      "url": "https://github.com/google-deepmind/formal-papers",
-      "stars": 1337,
-      "forks": 156,
-      "language": "Lean",
-      "updated_at": "2026-12-08T08:41:29Z"
-    },
-    {
-      "name": "MiniMax-AI/MiniMax-M4",
-      "description": null,
-      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-      "stars": 1208,
-      "forks": 56,
-      "language": null,
-      "updated_at": "2026-12-08T08:22:07Z"
-    },
-    {
-      "name": "RX-003/g1-multiline-research",
-      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
-      "url": "https://github.com/RX-003/g1-multiline-research",
-      "stars": 1132,
-      "forks": 468,
+      "name": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "stars": 1815,
+      "forks": 283,
       "language": "Python",
-      "updated_at": "2026-12-08T08:29:24Z"
-    },
-    {
-      "name": "atomsprout/vphone-windows",
-      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "url": "https://github.com/atomsprout/vphone-windows",
-      "stars": 1123,
-      "forks": 115,
-      "language": "PowerShell",
-      "updated_at": "2026-12-08T08:41:07Z"
-    },
-    {
-      "name": "datawhalechina/how-agentic",
-      "description": "📚 《从零开始设计智能体》",
-      "url": "https://github.com/datawhalechina/how-agentic",
-      "stars": 1044,
-      "forks": 99,
-      "language": "Python",
-      "updated_at": "2026-12-08T08:42:48Z"
-    },
-    {
-      "name": "DimitriFourny/vibeOS",
-      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
-      "url": "https://github.com/DimitriFourny/vibeOS",
-      "stars": 880,
-      "forks": 101,
-      "language": "Rust",
-      "updated_at": "2026-12-08T08:36:08Z"
-    },
-    {
-      "name": "EL4CTEO/rust-blender-mcp",
-      "description": "Blender MCP, in Rust. 20x faster tool calls.",
-      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
-      "stars": 849,
-      "forks": 59,
-      "language": "Rust",
-      "updated_at": "2026-12-08T08:40:53Z"
-    },
-    {
-      "name": "sarvarbekabdupattoyev/dictator-win",
-      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
-      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
-      "stars": 819,
-      "forks": 5,
-      "language": "Python",
-      "updated_at": "2026-12-08T05:23:35Z"
-    },
-    {
-      "name": "nvdriver/nvdriver-windows",
-      "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
-      "url": "https://github.com/nvdriver/nvdriver-windows",
-      "stars": 804,
-      "forks": 43,
-      "language": "Rust",
-      "updated_at": "2026-12-08T08:27:15Z"
-    },
-    {
-      "name": "VRonGitHub/RustCord",
-      "description": "Lightweight native Discord client for Windows, Linux and macOS, written in Rust. No Electron, no browser engine.",
-      "url": "https://github.com/VRonGitHub/RustCord",
-      "stars": 703,
-      "forks": 86,
-      "language": "Rust",
-      "updated_at": "2026-12-08T08:37:59Z"
-    },
-    {
-      "name": "huladabang/luci-theme-maofan",
-      "description": "MaoFan（猫点饭）OpenWrt / ImmortalWrt 24.10+ 现代极简主题与家庭网络仪表盘",
-      "url": "https://github.com/huladabang/luci-theme-maofan",
-      "stars": 694,
-      "forks": 67,
-      "language": "JavaScript",
-      "updated_at": "2026-12-08T08:43:20Z"
-    },
-    {
-      "name": "BilibiliSponsorBlock/plugin",
-      "description": "小电视空降助手（Re 复活版？）",
-      "url": "https://github.com/BilibiliSponsorBlock/plugin",
-      "stars": 691,
-      "forks": 47,
-      "language": "TypeScript",
-      "updated_at": "2026-12-08T08:36:39Z"
+      "updated_at": "2026-12-09T08:04:24Z"
     },
     {
       "name": "sai2fast/zword",
       "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
       "url": "https://github.com/sai2fast/zword",
-      "stars": 669,
-      "forks": 74,
+      "stars": 1538,
+      "forks": 177,
       "language": "Rust",
-      "updated_at": "2026-12-08T08:43:19Z"
+      "updated_at": "2026-12-09T08:02:48Z"
     },
     {
-      "name": "vercel-labs/tui",
-      "description": "Fast terminal apps in TypeScript, compiled to native",
-      "url": "https://github.com/vercel-labs/tui",
-      "stars": 632,
-      "forks": 28,
-      "language": "TypeScript",
-      "updated_at": "2026-12-08T08:06:41Z"
+      "name": "google-deepmind/formal-papers",
+      "description": "Open collection of machine-checked mathematical and computer science formalizations in Lean 4",
+      "url": "https://github.com/google-deepmind/formal-papers",
+      "stars": 1425,
+      "forks": 167,
+      "language": "Lean",
+      "updated_at": "2026-12-09T07:56:05Z"
     },
     {
-      "name": "liebridunin1973/meshmuse",
-      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "url": "https://github.com/liebridunin1973/meshmuse",
-      "stars": 611,
-      "forks": 9,
-      "language": null,
-      "updated_at": "2026-12-08T08:43:21Z"
+      "name": "atomsprout/vphone-windows",
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "stars": 1379,
+      "forks": 143,
+      "language": "PowerShell",
+      "updated_at": "2026-12-09T08:04:12Z"
     },
     {
-      "name": "aporiafox/AI-Xue",
-      "description": "《AI学》普通高中人工智能通识课程实验教科书（上、下两册 Typst 源码与高清 PDF，CC BY-NC-SA 4.0）",
-      "url": "https://github.com/aporiafox/AI-Xue",
-      "stars": 572,
-      "forks": 59,
-      "language": "Typst",
-      "updated_at": "2026-12-08T08:37:08Z"
-    },
-    {
-      "name": "Kenzamn/lily",
+      "name": "Covex-Code/covex-neuron",
       "description": null,
-      "url": "https://github.com/Kenzamn/lily",
-      "stars": 521,
-      "forks": 118,
-      "language": "HTML",
-      "updated_at": "2026-12-08T05:27:19Z"
+      "url": "https://github.com/Covex-Code/covex-neuron",
+      "stars": 1259,
+      "forks": 649,
+      "language": "Python",
+      "updated_at": "2026-12-09T05:53:08Z"
+    },
+    {
+      "name": "datawhalechina/how-agentic",
+      "description": "📚 《从零开始设计智能体》",
+      "url": "https://github.com/datawhalechina/how-agentic",
+      "stars": 1258,
+      "forks": 115,
+      "language": "Python",
+      "updated_at": "2026-12-09T08:04:03Z"
+    },
+    {
+      "name": "MiniMax-AI/MiniMax-M4",
+      "description": null,
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "stars": 1246,
+      "forks": 56,
+      "language": null,
+      "updated_at": "2026-12-09T08:01:59Z"
+    },
+    {
+      "name": "RX-003/g1-multiline-research",
+      "description": "Google One 多商品订阅链路复现笔记：操作手册 + 踩坑清单",
+      "url": "https://github.com/RX-003/g1-multiline-research",
+      "stars": 1213,
+      "forks": 478,
+      "language": "Python",
+      "updated_at": "2026-12-09T08:01:49Z"
+    },
+    {
+      "name": "EL4CTEO/rust-blender-mcp",
+      "description": "Blender MCP, in Rust. 20x faster tool calls.",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "stars": 1060,
+      "forks": 80,
+      "language": "Rust",
+      "updated_at": "2026-12-09T07:58:11Z"
     },
     {
       "name": "shengshu-ai/Vidu-S3",
       "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
       "url": "https://github.com/shengshu-ai/Vidu-S3",
-      "stars": 503,
-      "forks": 72,
+      "stars": 991,
+      "forks": 140,
       "language": "Python",
-      "updated_at": "2026-12-08T08:40:20Z"
+      "updated_at": "2026-12-09T08:03:05Z"
     },
     {
-      "name": "peroroti1973/biomewright",
-      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
-      "url": "https://github.com/peroroti1973/biomewright",
-      "stars": 470,
-      "forks": 5,
+      "name": "nvdriver/nvdriver-windows",
+      "description": "The Official Unofficial NVIDIA Windows Driver — 100% Rust, clean-room, open-source driver for CUDA, Desktop & Gaming built on nvdriver",
+      "url": "https://github.com/nvdriver/nvdriver-windows",
+      "stars": 986,
+      "forks": 51,
+      "language": "Rust",
+      "updated_at": "2026-12-09T08:01:33Z"
+    },
+    {
+      "name": "QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "stars": 985,
+      "forks": 57,
+      "language": "Rust",
+      "updated_at": "2026-12-09T07:58:45Z"
+    },
+    {
+      "name": "DimitriFourny/vibeOS",
+      "description": "From-scratch arm64 OS in Rust with a desktop, written entirely by LLMs. Zero dependencies, 739 KiB kernel.",
+      "url": "https://github.com/DimitriFourny/vibeOS",
+      "stars": 921,
+      "forks": 109,
+      "language": "Rust",
+      "updated_at": "2026-12-09T08:01:15Z"
+    },
+    {
+      "name": "liebridunin1973/meshmuse",
+      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "stars": 829,
+      "forks": 10,
       "language": null,
-      "updated_at": "2026-12-08T08:43:51Z"
+      "updated_at": "2026-12-09T08:01:33Z"
     },
     {
-      "name": "PIE-xu/WCDuoGlass",
-      "description": "在非 iPhone Duo 的直板机上，用数据层方式打开微信 8.0.81 的液态玻璃（Liquid Glass）界面。",
-      "url": "https://github.com/PIE-xu/WCDuoGlass",
-      "stars": 467,
-      "forks": 40,
-      "language": "Objective-C",
-      "updated_at": "2026-12-08T08:37:06Z"
+      "name": "sarvarbekabdupattoyev/dictator-win",
+      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win",
+      "stars": 821,
+      "forks": 6,
+      "language": "Python",
+      "updated_at": "2026-12-09T06:58:51Z"
+    },
+    {
+      "name": "BilibiliSponsorBlock/plugin",
+      "description": "小电视空降助手（Re 复活版？）",
+      "url": "https://github.com/BilibiliSponsorBlock/plugin",
+      "stars": 818,
+      "forks": 55,
+      "language": "TypeScript",
+      "updated_at": "2026-12-09T07:57:15Z"
+    },
+    {
+      "name": "bunnymarcus/nano-banana-3-api",
+      "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+      "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+      "stars": 777,
+      "forks": 5,
+      "language": "Python",
+      "updated_at": "2026-12-09T04:44:39Z"
+    },
+    {
+      "name": "aporiafox/AI-Xue",
+      "description": "Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI & LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes & scripts MIT.",
+      "url": "https://github.com/aporiafox/AI-Xue",
+      "stars": 742,
+      "forks": 87,
+      "language": "Typst",
+      "updated_at": "2026-12-09T07:51:41Z"
+    },
+    {
+      "name": "Aditya1404Sal/wasmdroid",
+      "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+      "url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "stars": 736,
+      "forks": 79,
+      "language": "JavaScript",
+      "updated_at": "2026-12-09T08:02:33Z"
     },
     {
       "name": "onuncapca1973/patchmind-free-api-for-blender",
       "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
       "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-      "stars": 465,
-      "forks": 4,
+      "stars": 700,
+      "forks": 7,
       "language": null,
-      "updated_at": "2026-12-08T08:43:57Z"
+      "updated_at": "2026-12-09T08:02:32Z"
     },
     {
-      "name": "bigedpauprof1983/commonvault",
-      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
-      "url": "https://github.com/bigedpauprof1983/commonvault",
-      "stars": 463,
-      "forks": 4,
-      "language": null,
-      "updated_at": "2026-12-08T08:37:44Z"
+      "name": "vercel-labs/tui",
+      "description": "Fast terminal apps in TypeScript, compiled to native",
+      "url": "https://github.com/vercel-labs/tui",
+      "stars": 699,
+      "forks": 31,
+      "language": "TypeScript",
+      "updated_at": "2026-12-09T07:55:39Z"
     },
     {
       "name": "righrasliastif1987/quadsmith",
       "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
       "url": "https://github.com/righrasliastif1987/quadsmith",
-      "stars": 457,
-      "forks": 5,
+      "stars": 681,
+      "forks": 8,
       "language": null,
-      "updated_at": "2026-12-08T08:41:56Z"
+      "updated_at": "2026-12-09T07:48:40Z"
+    },
+    {
+      "name": "peroroti1973/biomewright",
+      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Biomewright banner\" width=\"100%\"</p",
+      "url": "https://github.com/peroroti1973/biomewright",
+      "stars": 681,
+      "forks": 7,
+      "language": null,
+      "updated_at": "2026-12-09T08:01:22Z"
+    },
+    {
+      "name": "bigedpauprof1983/commonvault",
+      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
+      "url": "https://github.com/bigedpauprof1983/commonvault",
+      "stars": 667,
+      "forks": 8,
+      "language": null,
+      "updated_at": "2026-12-09T08:02:22Z"
+    },
+    {
+      "name": "bruceblay/materia-ui",
+      "description": null,
+      "url": "https://github.com/bruceblay/materia-ui",
+      "stars": 616,
+      "forks": 19,
+      "language": "TypeScript",
+      "updated_at": "2026-12-09T08:04:25Z"
+    },
+    {
+      "name": "NVlabs/nanolize",
+      "description": "Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD",
+      "url": "https://github.com/NVlabs/nanolize",
+      "stars": 580,
+      "forks": 36,
+      "language": "Python",
+      "updated_at": "2026-12-09T07:49:29Z"
     }
   ]
 }
