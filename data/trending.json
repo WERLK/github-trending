@@ -1,257 +1,248 @@
 {
-  "fetched_at": "2026-12-11T12:24:35.114Z",
+  "fetched_at": "2026-12-12T12:33:59.681Z",
   "repos": [
-    {
-      "name": "larpcity/larp",
-      "description": "LarpCity main repository. Read-only mirror: git.larpcity.xyz/larpcity/larp",
-      "url": "https://github.com/larpcity/larp",
-      "stars": 15867,
-      "forks": 2521,
-      "language": "HLSL",
-      "updated_at": "2026-12-11T12:22:23Z"
-    },
     {
       "name": "tiann/iDroid",
       "description": "Open an app. You're in iOS.",
       "url": "https://github.com/tiann/iDroid",
-      "stars": 6670,
-      "forks": 736,
+      "stars": 9224,
+      "forks": 978,
       "language": "C++",
-      "updated_at": "2026-12-11T12:24:24Z"
+      "updated_at": "2026-12-12T12:33:51Z"
     },
     {
       "name": "HKUDS/Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "url": "https://github.com/HKUDS/Game-Anything",
-      "stars": 6073,
-      "forks": 564,
+      "stars": 6369,
+      "forks": 594,
       "language": "JavaScript",
-      "updated_at": "2026-12-11T12:20:44Z"
-    },
-    {
-      "name": "RitOnchain/awesome-claude-trading",
-      "description": "Curated list of awesome Claude trading resources.",
-      "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "stars": 4287,
-      "forks": 637,
-      "language": "Python",
-      "updated_at": "2026-12-11T12:13:19Z"
+      "updated_at": "2026-12-12T12:27:34Z"
     },
     {
       "name": "51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": 3246,
-      "forks": 323,
+      "stars": 5463,
+      "forks": 552,
       "language": "Python",
-      "updated_at": "2026-12-11T12:23:43Z"
-    },
-    {
-      "name": "51bodila/quant-trading-math",
-      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
-      "url": "https://github.com/51bodila/quant-trading-math",
-      "stars": 3150,
-      "forks": 719,
-      "language": "Python",
-      "updated_at": "2026-12-11T12:22:26Z"
-    },
-    {
-      "name": "Covex-Code/covex-neuron",
-      "description": "Performance-engineered production LLM inference engine and NKI kernel stack for AWS Trainium, built on vLLM.",
-      "url": "https://github.com/Covex-Code/covex-neuron",
-      "stars": 3133,
-      "forks": 1581,
-      "language": "Python",
-      "updated_at": "2026-12-11T12:19:43Z"
-    },
-    {
-      "name": "MiniMax-AI/MFlashKV",
-      "description": null,
-      "url": "https://github.com/MiniMax-AI/MFlashKV",
-      "stars": 2957,
-      "forks": 299,
-      "language": "C++",
-      "updated_at": "2026-12-11T11:56:43Z"
-    },
-    {
-      "name": "sai2fast/zword",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "url": "https://github.com/sai2fast/zword",
-      "stars": 2398,
-      "forks": 286,
-      "language": "Rust",
-      "updated_at": "2026-12-11T12:18:19Z"
+      "updated_at": "2026-12-12T12:31:27Z"
     },
     {
       "name": "skuza-oss/vodka",
       "description": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9",
       "url": "https://github.com/skuza-oss/vodka",
-      "stars": 2372,
-      "forks": 191,
+      "stars": 4493,
+      "forks": 437,
       "language": "HLSL",
-      "updated_at": "2026-12-11T12:24:18Z"
+      "updated_at": "2026-12-12T12:33:56Z"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading",
+      "stars": 4395,
+      "forks": 653,
+      "language": "Python",
+      "updated_at": "2026-12-12T12:12:00Z"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
+      "url": "https://github.com/51bodila/quant-trading-math",
+      "stars": 3586,
+      "forks": 806,
+      "language": "Python",
+      "updated_at": "2026-12-12T12:22:03Z"
     },
     {
       "name": "Misakago/langcore-live2d-studio",
       "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
       "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "stars": 2349,
-      "forks": 241,
+      "stars": 2803,
+      "forks": 316,
       "language": "TypeScript",
-      "updated_at": "2026-12-11T12:21:15Z"
+      "updated_at": "2026-12-12T12:28:27Z"
     },
     {
       "name": "QwenLM/Qwen-SVG",
       "description": null,
       "url": "https://github.com/QwenLM/Qwen-SVG",
-      "stars": 2245,
-      "forks": 74,
+      "stars": 2791,
+      "forks": 101,
       "language": null,
-      "updated_at": "2026-12-11T12:21:04Z"
+      "updated_at": "2026-12-12T12:30:35Z"
     },
     {
-      "name": "QwinkleTee/fastsh",
-      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
-      "url": "https://github.com/QwinkleTee/fastsh",
-      "stars": 1948,
-      "forks": 120,
+      "name": "sai2fast/zword",
+      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
+      "url": "https://github.com/sai2fast/zword",
+      "stars": 2599,
+      "forks": 320,
       "language": "Rust",
-      "updated_at": "2026-12-11T12:16:45Z"
-    },
-    {
-      "name": "atomsprout/vphone-windows",
-      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
-      "url": "https://github.com/atomsprout/vphone-windows",
-      "stars": 1920,
-      "forks": 211,
-      "language": "Swift",
-      "updated_at": "2026-12-11T12:23:13Z"
-    },
-    {
-      "name": "liebridunin1973/meshmuse",
-      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "url": "https://github.com/liebridunin1973/meshmuse",
-      "stars": 1432,
-      "forks": 21,
-      "language": null,
-      "updated_at": "2026-12-11T12:11:24Z"
-    },
-    {
-      "name": "shengshu-ai/Vidu-S3",
-      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-      "url": "https://github.com/shengshu-ai/Vidu-S3",
-      "stars": 1361,
-      "forks": 185,
-      "language": "Python",
-      "updated_at": "2026-12-11T12:13:59Z"
+      "updated_at": "2026-12-12T12:10:31Z"
     },
     {
       "name": "anshpay/simbox",
       "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
       "url": "https://github.com/anshpay/simbox",
-      "stars": 1340,
-      "forks": 112,
+      "stars": 2548,
+      "forks": 230,
       "language": "Python",
-      "updated_at": "2026-12-11T12:23:01Z"
-    },
-    {
-      "name": "facebookresearch/universal-brain",
-      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "stars": 1274,
-      "forks": 153,
-      "language": "Jupyter Notebook",
-      "updated_at": "2026-12-11T12:16:54Z"
-    },
-    {
-      "name": "Aditya1404Sal/wasmdroid",
-      "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
-      "url": "https://github.com/Aditya1404Sal/wasmdroid",
-      "stars": 1271,
-      "forks": 142,
-      "language": "JavaScript",
-      "updated_at": "2026-12-11T12:11:16Z"
-    },
-    {
-      "name": "BilibiliSponsorBlock/plugin",
-      "description": "我将如闪电般空降！",
-      "url": "https://github.com/BilibiliSponsorBlock/plugin",
-      "stars": 1251,
-      "forks": 74,
-      "language": "TypeScript",
-      "updated_at": "2026-12-11T12:06:40Z"
-    },
-    {
-      "name": "anomalyco/tear",
-      "description": "Deterministic simulation and model-based testing. Verify your code.",
-      "url": "https://github.com/anomalyco/tear",
-      "stars": 1249,
-      "forks": 28,
-      "language": "TypeScript",
-      "updated_at": "2026-12-11T12:23:37Z"
+      "updated_at": "2026-12-12T12:33:37Z"
     },
     {
       "name": "RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "stars": 927,
-      "forks": 123,
+      "stars": 2335,
+      "forks": 279,
       "language": "Python",
-      "updated_at": "2026-12-11T12:23:17Z"
+      "updated_at": "2026-12-12T12:32:46Z"
     },
     {
-      "name": "bunnymarcus/nano-banana-3-api",
-      "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
-      "url": "https://github.com/bunnymarcus/nano-banana-3-api",
-      "stars": 804,
-      "forks": 133,
-      "language": "Python",
-      "updated_at": "2026-12-11T05:27:37Z"
+      "name": "atomsprout/vphone-windows",
+      "description": "Run full iOS as a windowed app on x86-64 Windows: an emulated virtual iPhone on QEMU, GPU-rendered through Vulkan.",
+      "url": "https://github.com/atomsprout/vphone-windows",
+      "stars": 2027,
+      "forks": 234,
+      "language": "Swift",
+      "updated_at": "2026-12-12T11:23:31Z"
     },
     {
-      "name": "vercel-labs/tui",
-      "description": "Fast terminal apps in TypeScript, compiled to native",
-      "url": "https://github.com/vercel-labs/tui",
-      "stars": 792,
-      "forks": 32,
+      "name": "QwinkleTee/fastsh",
+      "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server in a standalone Rust .exe",
+      "url": "https://github.com/QwinkleTee/fastsh",
+      "stars": 2020,
+      "forks": 131,
+      "language": "Rust",
+      "updated_at": "2026-12-12T12:23:35Z"
+    },
+    {
+      "name": "anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "url": "https://github.com/anomalyco/tear",
+      "stars": 1588,
+      "forks": 39,
       "language": "TypeScript",
-      "updated_at": "2026-12-11T10:43:11Z"
+      "updated_at": "2026-12-12T12:30:28Z"
+    },
+    {
+      "name": "shengshu-ai/Vidu-S3",
+      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
+      "url": "https://github.com/shengshu-ai/Vidu-S3",
+      "stars": 1486,
+      "forks": 192,
+      "language": "Python",
+      "updated_at": "2026-12-12T11:21:50Z"
+    },
+    {
+      "name": "MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-Desktop",
+      "stars": 1457,
+      "forks": 1,
+      "language": "HTML",
+      "updated_at": "2026-12-12T12:22:09Z"
+    },
+    {
+      "name": "liebridunin1973/meshmuse",
+      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "stars": 1435,
+      "forks": 22,
+      "language": null,
+      "updated_at": "2026-12-12T04:23:17Z"
+    },
+    {
+      "name": "facebookresearch/universal-brain",
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "stars": 1423,
+      "forks": 188,
+      "language": "Jupyter Notebook",
+      "updated_at": "2026-12-12T11:53:30Z"
+    },
+    {
+      "name": "Aditya1404Sal/wasmdroid",
+      "description": "📱 Android 17 (LineageOS 24) running entirely in a browser tab, on a real Linux kernel compiled to WebAssembly. No install, no cloud phone: open the page, drop in an APK, and it runs.",
+      "url": "https://github.com/Aditya1404Sal/wasmdroid",
+      "stars": 1408,
+      "forks": 157,
+      "language": "JavaScript",
+      "updated_at": "2026-12-12T12:25:52Z"
     },
     {
       "name": "erkamyaman/sleepytoken",
       "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
       "url": "https://github.com/erkamyaman/sleepytoken",
-      "stars": 784,
-      "forks": 72,
+      "stars": 1009,
+      "forks": 85,
       "language": "Rust",
-      "updated_at": "2026-12-11T12:17:19Z"
+      "updated_at": "2026-12-12T12:17:44Z"
     },
     {
       "name": "maobao-ai/banana3-25d-parallax",
       "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
       "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-      "stars": 760,
-      "forks": 65,
+      "stars": 974,
+      "forks": 98,
       "language": "Python",
-      "updated_at": "2026-12-11T12:19:15Z"
+      "updated_at": "2026-12-12T12:14:05Z"
     },
     {
-      "name": "onuncapca1973/patchmind-free-api-for-blender",
-      "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-      "stars": 715,
-      "forks": 8,
+      "name": "warpdotdev/open-factory-spec",
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "stars": 896,
+      "forks": 57,
       "language": null,
-      "updated_at": "2026-12-11T03:55:30Z"
+      "updated_at": "2026-12-12T12:32:26Z"
+    },
+    {
+      "name": "bunnymarcus/nano-banana-3-api",
+      "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
+      "url": "https://github.com/bunnymarcus/nano-banana-3-api",
+      "stars": 803,
+      "forks": 133,
+      "language": "Python",
+      "updated_at": "2026-12-12T07:28:43Z"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+      "stars": 794,
+      "forks": 55,
+      "language": "Python",
+      "updated_at": "2026-12-12T12:32:34Z"
     },
     {
       "name": "DominikScholz/walzer",
       "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
       "url": "https://github.com/DominikScholz/walzer",
-      "stars": 700,
-      "forks": 58,
+      "stars": 736,
+      "forks": 61,
       "language": "TypeScript",
-      "updated_at": "2026-12-11T11:46:39Z"
+      "updated_at": "2026-12-12T11:51:07Z"
+    },
+    {
+      "name": "onuncapca1973/patchmind-free-api-for-blender",
+      "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
+      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
+      "stars": 716,
+      "forks": 8,
+      "language": null,
+      "updated_at": "2026-12-12T11:16:50Z"
+    },
+    {
+      "name": "bruceblay/materia-ui",
+      "description": null,
+      "url": "https://github.com/bruceblay/materia-ui",
+      "stars": 697,
+      "forks": 24,
+      "language": "TypeScript",
+      "updated_at": "2026-12-12T09:21:46Z"
     },
     {
       "name": "righrasliastif1987/quadsmith",
@@ -263,13 +254,22 @@
       "updated_at": "2026-12-10T04:27:06Z"
     },
     {
-      "name": "suyash-singh101/fast-dpdfnet",
-      "description": "Cut CPU usage by up to 82%-84% (5.6x-6.4x faster) and model size by 67% for Ceva-IP/DPDFNet real-time speech enhancement",
-      "url": "https://github.com/suyash-singh101/fast-dpdfnet",
-      "stars": 680,
-      "forks": 56,
+      "name": "weightspacelabs/theta",
+      "description": "Theta - a foundation model of neural networks",
+      "url": "https://github.com/weightspacelabs/theta",
+      "stars": 688,
+      "forks": 74,
       "language": "Python",
-      "updated_at": "2026-12-11T11:53:13Z"
+      "updated_at": "2026-12-12T09:35:10Z"
+    },
+    {
+      "name": "bigedpauprof1983/commonvault",
+      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
+      "url": "https://github.com/bigedpauprof1983/commonvault",
+      "stars": 679,
+      "forks": 9,
+      "language": null,
+      "updated_at": "2026-12-10T04:28:55Z"
     }
   ]
 }
