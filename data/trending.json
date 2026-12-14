@@ -1,275 +1,275 @@
 {
-  "fetched_at": "2026-12-13T10:23:24.465Z",
+  "fetched_at": "2026-12-14T11:08:02.145Z",
   "repos": [
     {
       "name": "tiann/iDroid",
       "description": "Open an app. You're in iOS.",
       "url": "https://github.com/tiann/iDroid",
-      "stars": 10752,
-      "forks": 1153,
+      "stars": 12298,
+      "forks": 1334,
       "language": "C++",
-      "updated_at": "2026-12-13T10:21:47Z"
+      "updated_at": "2026-12-14T11:08:01Z"
     },
     {
       "name": "51bodila/all-uncensored-ai",
       "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.",
       "url": "https://github.com/51bodila/all-uncensored-ai",
-      "stars": 5997,
-      "forks": 616,
+      "stars": 6488,
+      "forks": 664,
       "language": "Python",
-      "updated_at": "2026-12-13T10:22:04Z"
+      "updated_at": "2026-12-14T11:07:12Z"
     },
     {
       "name": "RitOnchain/awesome-claude-trading",
       "description": "Curated list of awesome Claude trading resources.",
       "url": "https://github.com/RitOnchain/awesome-claude-trading",
-      "stars": 4484,
-      "forks": 664,
+      "stars": 4545,
+      "forks": 676,
       "language": "Python",
-      "updated_at": "2026-12-13T10:14:02Z"
+      "updated_at": "2026-12-14T11:00:37Z"
     },
     {
       "name": "51bodila/quant-trading-math",
       "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included.",
       "url": "https://github.com/51bodila/quant-trading-math",
-      "stars": 3696,
-      "forks": 829,
+      "stars": 3851,
+      "forks": 854,
       "language": "Python",
-      "updated_at": "2026-12-13T09:54:14Z"
-    },
-    {
-      "name": "Misakago/langcore-live2d-studio",
-      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
-      "url": "https://github.com/Misakago/langcore-live2d-studio",
-      "stars": 3013,
-      "forks": 339,
-      "language": "TypeScript",
-      "updated_at": "2026-12-13T10:19:18Z"
-    },
-    {
-      "name": "QwenLM/Qwen-SVG",
-      "description": null,
-      "url": "https://github.com/QwenLM/Qwen-SVG",
-      "stars": 3010,
-      "forks": 126,
-      "language": null,
-      "updated_at": "2026-12-13T10:22:28Z"
+      "updated_at": "2026-12-14T11:02:50Z"
     },
     {
       "name": "anshpay/simbox",
       "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms instant-wake macOS KVM.",
       "url": "https://github.com/anshpay/simbox",
-      "stars": 2994,
-      "forks": 287,
+      "stars": 3257,
+      "forks": 301,
       "language": "Python",
-      "updated_at": "2026-12-13T10:17:27Z"
+      "updated_at": "2026-12-14T10:54:03Z"
     },
     {
-      "name": "sai2fast/zword",
-      "description": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes.",
-      "url": "https://github.com/sai2fast/zword",
-      "stars": 2722,
-      "forks": 340,
-      "language": "Rust",
-      "updated_at": "2026-12-13T10:21:37Z"
+      "name": "Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "stars": 3181,
+      "forks": 363,
+      "language": "TypeScript",
+      "updated_at": "2026-12-14T11:03:53Z"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "description": null,
+      "url": "https://github.com/QwenLM/Qwen-SVG",
+      "stars": 3177,
+      "forks": 133,
+      "language": null,
+      "updated_at": "2026-12-14T11:01:33Z"
     },
     {
       "name": "RitOnchain/awesome-free-ai-apis",
       "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
       "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-      "stars": 2640,
-      "forks": 317,
+      "stars": 2792,
+      "forks": 337,
       "language": "Python",
-      "updated_at": "2026-12-13T10:21:34Z"
-    },
-    {
-      "name": "anomalyco/tear",
-      "description": "Deterministic simulation and model-based testing. Verify your code.",
-      "url": "https://github.com/anomalyco/tear",
-      "stars": 1696,
-      "forks": 45,
-      "language": "TypeScript",
-      "updated_at": "2026-12-13T10:14:54Z"
+      "updated_at": "2026-12-14T10:53:10Z"
     },
     {
       "name": "ACE-Music/ACE-Music-V1-Flash",
       "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio decoder for MLX, PyTorch/vLLM and C++.",
       "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-      "stars": 1558,
-      "forks": 122,
+      "stars": 2215,
+      "forks": 179,
       "language": "Python",
-      "updated_at": "2026-12-13T10:21:16Z"
+      "updated_at": "2026-12-14T11:06:46Z"
     },
     {
-      "name": "shengshu-ai/Vidu-S3",
-      "description": "The open-source repository for Vidu S3: Real-Time Interaction, Editing, and Code-Driven Gaming.",
-      "url": "https://github.com/shengshu-ai/Vidu-S3",
-      "stars": 1538,
-      "forks": 200,
-      "language": "Python",
-      "updated_at": "2026-12-13T10:12:39Z"
-    },
-    {
-      "name": "facebookresearch/universal-brain",
-      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
-      "url": "https://github.com/facebookresearch/universal-brain",
-      "stars": 1506,
-      "forks": 201,
-      "language": "Jupyter Notebook",
-      "updated_at": "2026-12-13T10:10:27Z"
-    },
-    {
-      "name": "MeshInfiltratorGuide/Lossless-Scaling-2026",
-      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "url": "https://github.com/MeshInfiltratorGuide/Lossless-Scaling-2026",
-      "stars": 1453,
-      "forks": 0,
-      "language": "HTML",
-      "updated_at": "2026-12-13T10:10:58Z"
-    },
-    {
-      "name": "liebridunin1973/meshmuse",
-      "description": "AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect.",
-      "url": "https://github.com/liebridunin1973/meshmuse",
-      "stars": 1438,
-      "forks": 23,
-      "language": null,
-      "updated_at": "2026-12-13T00:20:00Z"
+      "name": "anomalyco/tear",
+      "description": "Deterministic simulation and model-based testing. Verify your code.",
+      "url": "https://github.com/anomalyco/tear",
+      "stars": 1758,
+      "forks": 48,
+      "language": "TypeScript",
+      "updated_at": "2026-12-14T10:37:34Z"
     },
     {
       "name": "anomalyco/blood",
       "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
       "url": "https://github.com/anomalyco/blood",
-      "stars": 1289,
-      "forks": 17,
+      "stars": 1689,
+      "forks": 23,
       "language": null,
-      "updated_at": "2026-12-13T10:17:22Z"
+      "updated_at": "2026-12-14T10:55:47Z"
     },
     {
-      "name": "warpdotdev/open-factory-spec",
-      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
-      "url": "https://github.com/warpdotdev/open-factory-spec",
-      "stars": 1142,
-      "forks": 75,
-      "language": null,
-      "updated_at": "2026-12-13T10:16:45Z"
-    },
-    {
-      "name": "erkamyaman/sleepytoken",
-      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
-      "url": "https://github.com/erkamyaman/sleepytoken",
-      "stars": 1122,
-      "forks": 106,
-      "language": "Rust",
-      "updated_at": "2026-12-13T10:22:42Z"
-    },
-    {
-      "name": "maobao-ai/banana3-25d-parallax",
-      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
-      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
-      "stars": 1041,
-      "forks": 108,
-      "language": "Python",
-      "updated_at": "2026-12-13T10:19:53Z"
-    },
-    {
-      "name": "51bodila/awesome-chatgpt-trading",
-      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
-      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
-      "stars": 934,
-      "forks": 104,
-      "language": "Python",
-      "updated_at": "2026-12-13T10:16:19Z"
+      "name": "facebookresearch/universal-brain",
+      "description": "Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS",
+      "url": "https://github.com/facebookresearch/universal-brain",
+      "stars": 1579,
+      "forks": 220,
+      "language": "Jupyter Notebook",
+      "updated_at": "2026-12-14T10:40:10Z"
     },
     {
       "name": "petergpt/cpp-3d-styles",
       "description": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene.",
       "url": "https://github.com/petergpt/cpp-3d-styles",
-      "stars": 817,
-      "forks": 77,
+      "stars": 1466,
+      "forks": 170,
       "language": "C++",
-      "updated_at": "2026-12-13T10:22:54Z"
+      "updated_at": "2026-12-14T11:03:28Z"
+    },
+    {
+      "name": "erkamyaman/sleepytoken",
+      "description": "Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.",
+      "url": "https://github.com/erkamyaman/sleepytoken",
+      "stars": 1344,
+      "forks": 128,
+      "language": "Rust",
+      "updated_at": "2026-12-14T11:07:14Z"
+    },
+    {
+      "name": "warpdotdev/open-factory-spec",
+      "description": "Open Factory Spec is an open, declarative specification for building software factories.",
+      "url": "https://github.com/warpdotdev/open-factory-spec",
+      "stars": 1277,
+      "forks": 84,
+      "language": null,
+      "updated_at": "2026-12-14T10:56:20Z"
+    },
+    {
+      "name": "maobao-ai/banana3-25d-parallax",
+      "description": "Turn ONE flat image into a 60fps 2.5D parallax reel using Nano Banana 3 native RGBA layer decomposition — real 3D depth, auto-inpainted occlusions, zero AI morphing. (Antigravity Agent Skill)",
+      "url": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "stars": 1124,
+      "forks": 118,
+      "language": "Python",
+      "updated_at": "2026-12-14T10:10:13Z"
+    },
+    {
+      "name": "51bodila/awesome-chatgpt-trading",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading",
+      "stars": 1022,
+      "forks": 119,
+      "language": "Python",
+      "updated_at": "2026-12-14T10:45:00Z"
+    },
+    {
+      "name": "mikutyan4/P-Accept",
+      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "url": "https://github.com/mikutyan4/P-Accept",
+      "stars": 976,
+      "forks": 62,
+      "language": "Python",
+      "updated_at": "2026-12-14T11:00:39Z"
+    },
+    {
+      "name": "ShintoKosei/Opusetta",
+      "description": "LSPosed (API 102) Device Region & Environment Guard Module for Android",
+      "url": "https://github.com/ShintoKosei/Opusetta",
+      "stars": 866,
+      "forks": 71,
+      "language": "Kotlin",
+      "updated_at": "2026-12-14T11:04:57Z"
+    },
+    {
+      "name": "erick-hj010/vpngate-auto-sub",
+      "description": "把 VPN Gate 节点自动变成不断线的 Mihomo 订阅：定时刷新＋IP 排位＋自动换班",
+      "url": "https://github.com/erick-hj010/vpngate-auto-sub",
+      "stars": 843,
+      "forks": 120,
+      "language": "Python",
+      "updated_at": "2026-12-14T10:53:28Z"
+    },
+    {
+      "name": "huami1314/Facet",
+      "description": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)",
+      "url": "https://github.com/huami1314/Facet",
+      "stars": 821,
+      "forks": 57,
+      "language": "Swift",
+      "updated_at": "2026-12-14T11:06:28Z"
     },
     {
       "name": "bunnymarcus/nano-banana-3-api",
       "description": "🍌👉 Nano Banana 3 API — Python, Node.js & cURL client for Gemini Nano Banana 3, Nano Banana Pro and Nano Banana 2.1. Transparent PNG, layers, SVG, 8K.",
       "url": "https://github.com/bunnymarcus/nano-banana-3-api",
-      "stars": 804,
+      "stars": 803,
       "forks": 134,
       "language": "Python",
-      "updated_at": "2026-12-13T02:34:19Z"
-    },
-    {
-      "name": "DominikScholz/walzer",
-      "description": "The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed.",
-      "url": "https://github.com/DominikScholz/walzer",
-      "stars": 764,
-      "forks": 63,
-      "language": "TypeScript",
-      "updated_at": "2026-12-13T09:32:01Z"
-    },
-    {
-      "name": "weightspacelabs/theta",
-      "description": "Theta - a foundation model of neural networks",
-      "url": "https://github.com/weightspacelabs/theta",
-      "stars": 727,
-      "forks": 79,
-      "language": "Python",
-      "updated_at": "2026-12-13T09:56:28Z"
-    },
-    {
-      "name": "onuncapca1973/patchmind-free-api-for-blender",
-      "description": "Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed.",
-      "url": "https://github.com/onuncapca1973/patchmind-free-api-for-blender",
-      "stars": 716,
-      "forks": 8,
-      "language": null,
-      "updated_at": "2026-12-12T11:16:50Z"
-    },
-    {
-      "name": "papapitufo/atlas",
-      "description": "Claude Code plugin: see a codebase as nested boxes, and what changed",
-      "url": "https://github.com/papapitufo/atlas",
-      "stars": 715,
-      "forks": 52,
-      "language": "JavaScript",
-      "updated_at": "2026-12-13T09:47:23Z"
-    },
-    {
-      "name": "righrasliastif1987/quadsmith",
-      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Quadsmith banner\" width=\"100%\"</p",
-      "url": "https://github.com/righrasliastif1987/quadsmith",
-      "stars": 696,
-      "forks": 9,
-      "language": null,
-      "updated_at": "2026-12-10T04:27:06Z"
+      "updated_at": "2026-12-14T05:16:30Z"
     },
     {
       "name": "Jaksenc/icon-design",
       "description": "One icon skill for Claude Code, Codex, and Cursor. Match your app's icons or draw crisp custom sets from scratch.",
       "url": "https://github.com/Jaksenc/icon-design",
-      "stars": 695,
-      "forks": 44,
+      "stars": 765,
+      "forks": 45,
       "language": "Python",
-      "updated_at": "2026-12-13T10:01:11Z"
+      "updated_at": "2026-12-14T10:52:11Z"
     },
     {
-      "name": "bigedpauprof1983/commonvault",
-      "description": "<p align=\"center\"<img src=\"docs/banner.png\" alt=\"Commonvault banner\" width=\"100%\"</p",
-      "url": "https://github.com/bigedpauprof1983/commonvault",
-      "stars": 679,
-      "forks": 9,
-      "language": null,
-      "updated_at": "2026-12-10T04:28:55Z"
+      "name": "weightspacelabs/theta",
+      "description": "Theta - a foundation model of neural networks",
+      "url": "https://github.com/weightspacelabs/theta",
+      "stars": 748,
+      "forks": 84,
+      "language": "Python",
+      "updated_at": "2026-12-14T11:03:42Z"
     },
     {
-      "name": "Rover1218/PixelPerch",
-      "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
-      "url": "https://github.com/Rover1218/PixelPerch",
-      "stars": 666,
-      "forks": 55,
-      "language": "Rust",
-      "updated_at": "2026-12-13T10:21:17Z"
+      "name": "hejingzhouai/geminidock",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "url": "https://github.com/hejingzhouai/geminidock",
+      "stars": 741,
+      "forks": 95,
+      "language": "Python",
+      "updated_at": "2026-12-14T10:54:31Z"
+    },
+    {
+      "name": "seek0999v2/Polaris",
+      "description": "Free Fortnite companion app for Windows: today's item shop, a map of every chest and NPC, sprites, Infinite odds and patch changes read from the game files. No sign-in needed.",
+      "url": "https://github.com/seek0999v2/Polaris",
+      "stars": 689,
+      "forks": 4,
+      "language": "JavaScript",
+      "updated_at": "2026-12-14T10:45:09Z"
+    },
+    {
+      "name": "lovisdotio/cloud-lab",
+      "description": "Volumetric clouds in WebGL 2. Seeded formations, animated airflow and a real-time lighting pipeline.",
+      "url": "https://github.com/lovisdotio/cloud-lab",
+      "stars": 615,
+      "forks": 64,
+      "language": "JavaScript",
+      "updated_at": "2026-12-14T11:05:42Z"
+    },
+    {
+      "name": "lostfnm/hotd0g",
+      "description": null,
+      "url": "https://github.com/lostfnm/hotd0g",
+      "stars": 608,
+      "forks": 161,
+      "language": "Objective-C",
+      "updated_at": "2026-12-14T10:56:58Z"
+    },
+    {
+      "name": "O2eg/prompt-and-agent-engineering",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering",
+      "stars": 592,
+      "forks": 6,
+      "language": "Python",
+      "updated_at": "2026-12-14T10:55:26Z"
+    },
+    {
+      "name": "zhenbai123/GPT-code-video-skills",
+      "description": "GPT代码生成视频技能包（GPT、Claude、Gemini、Muse、豆包、千问、MiniMax 都适用）— 支持反推视频提示词与逆向拆解（融合 rea-video 源码），全量整合 662 个开源 AI 纯代码视频技能、10 大分类手册与零依赖本地脚本",
+      "url": "https://github.com/zhenbai123/GPT-code-video-skills",
+      "stars": 562,
+      "forks": 74,
+      "language": "Python",
+      "updated_at": "2026-12-14T11:06:45Z"
     }
   ]
 }
