@@ -1,275 +1,275 @@
 {
-  "fetched_at": "2026-12-22T04:28:59.149Z",
+  "fetched_at": "2026-12-23T03:44:04.916Z",
   "repos": [
     {
       "name": "anthropics/rattle",
       "description": null,
       "url": "https://github.com/anthropics/rattle",
-      "stars": 30086,
-      "forks": 2446,
+      "stars": 31639,
+      "forks": 2612,
       "language": "Rust",
-      "updated_at": "2026-12-22T04:28:26Z"
+      "updated_at": "2026-12-23T03:43:57Z"
     },
     {
       "name": "the-shop/mitnc",
       "description": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
       "url": "https://github.com/the-shop/mitnc",
-      "stars": 20075,
-      "forks": 527,
+      "stars": 22248,
+      "forks": 616,
       "language": null,
-      "updated_at": "2026-12-22T04:28:41Z"
+      "updated_at": "2026-12-23T03:43:36Z"
     },
     {
       "name": "jonathanmuller/NoModem",
       "description": "LTE on a $5 ESP32-S3: no modem chip, no SIM card. The Wi-Fi radio becomes a software-defined LTE phone with a SoftSIM, real IP, UDP and TCP sockets. Includes a receive-only cell scanner.",
       "url": "https://github.com/jonathanmuller/NoModem",
-      "stars": 9761,
-      "forks": 1238,
+      "stars": 10649,
+      "forks": 1372,
       "language": "C",
-      "updated_at": "2026-12-22T04:27:05Z"
-    },
-    {
-      "name": "GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "description": "Native macOS 27.3 on OPPO Pad Mini (OPD2515, 8.8-inch 2.5K 144Hz OLED) with iPadOS-grade touch UX, boot images & dual-boot guides",
-      "url": "https://github.com/GuangYiDing/OPPO-Pad-Mini-macOS-Release",
-      "stars": 2888,
-      "forks": 448,
-      "language": "C++",
-      "updated_at": "2026-12-22T04:28:39Z"
+      "updated_at": "2026-12-23T03:34:29Z"
     },
     {
       "name": "Bndrwe/bob",
-      "description": "3D modeling, lighting and path tracing for AI agents. 194x faster than Blender on average across 31 benchmark parts. One 1.11 MB file, no dependencies.",
+      "description": "A 3D modeling, lighting and rendering engine for AI agents. One 1.16 MB file, no dependencies.",
       "url": "https://github.com/Bndrwe/bob",
-      "stars": 2865,
-      "forks": 250,
+      "stars": 3104,
+      "forks": 276,
       "language": "Python",
-      "updated_at": "2026-12-22T04:21:49Z"
+      "updated_at": "2026-12-23T03:40:36Z"
     },
     {
-      "name": "SirilLM/siri-llm",
-      "description": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型",
-      "url": "https://github.com/SirilLM/siri-llm",
-      "stars": 2534,
-      "forks": 299,
-      "language": "JavaScript",
-      "updated_at": "2026-12-22T04:26:31Z"
-    },
-    {
-      "name": "emberian/swarmholler",
-      "description": "Search Anna’s Archive and other book and paper catalogs offline. Retrieve individual files via BitTorrent or find open-access PDFs by DOI.",
-      "url": "https://github.com/emberian/swarmholler",
-      "stars": 2317,
-      "forks": 257,
+      "name": "21ar/open-ui",
+      "description": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers.",
+      "url": "https://github.com/21ar/open-ui",
+      "stars": 2798,
+      "forks": 315,
       "language": "Python",
-      "updated_at": "2026-12-22T04:28:45Z"
+      "updated_at": "2026-12-23T03:43:40Z"
     },
     {
       "name": "julianpatrick73/Anime-AI-Image-Video-Generator",
       "description": "Anime AI image & video generator: create anime characters, chat with them and get anime-style pictures right in the browser. Not a streaming site. 18+. Try it: https://dchai.in/g/github.com/ss",
       "url": "https://github.com/julianpatrick73/Anime-AI-Image-Video-Generator",
-      "stars": 2227,
-      "forks": 3,
+      "stars": 2237,
+      "forks": 5,
       "language": "Python",
-      "updated_at": "2026-12-22T04:14:54Z"
+      "updated_at": "2026-12-23T02:52:49Z"
     },
     {
       "name": "khanhduytran0/3uFPSync",
       "description": "Standalone script to install 3uTools' FairPlay creds to device, allow permasigning of delisted apps",
       "url": "https://github.com/khanhduytran0/3uFPSync",
-      "stars": 1991,
-      "forks": 337,
+      "stars": 2050,
+      "forks": 353,
       "language": "Python",
-      "updated_at": "2026-12-22T04:05:08Z"
-    },
-    {
-      "name": "TiElixir/blender-anything",
-      "description": "Film a place on your phone, get it back in Blender at real size. An agent skill that measures first and labels its guesses.",
-      "url": "https://github.com/TiElixir/blender-anything",
-      "stars": 1874,
-      "forks": 142,
-      "language": "Python",
-      "updated_at": "2026-12-22T04:19:37Z"
+      "updated_at": "2026-12-23T03:42:34Z"
     },
     {
       "name": "Sudhendra/pretrain-index",
       "description": "Markdown-first pre-training knowledge base & lite-graph: 354 specs, 1,450 edges, 24 frontier lab fleets, 1,104 live-verified sources, REST/Scalar API & MCP",
       "url": "https://github.com/Sudhendra/pretrain-index",
-      "stars": 1681,
-      "forks": 450,
+      "stars": 1735,
+      "forks": 461,
       "language": "TypeScript",
-      "updated_at": "2026-12-22T04:23:34Z"
+      "updated_at": "2026-12-23T01:59:51Z"
     },
     {
       "name": "51bodila/101-percent-of-astra-6.3",
       "description": "unlock 101% of GPT-6.3 Astra, set up the way OpenAI's engineers recommend. full AGENTS.md, one install",
       "url": "https://github.com/51bodila/101-percent-of-astra-6.3",
-      "stars": 1515,
-      "forks": 87,
+      "stars": 1546,
+      "forks": 89,
       "language": "PowerShell",
-      "updated_at": "2026-12-22T04:09:20Z"
+      "updated_at": "2026-12-23T03:43:41Z"
     },
     {
       "name": "stefaniaeth2/uncensored-ai-photo-video-generator",
       "description": "Best AI For Generating Images And Videos For Free. Realistic results, fast generation, and millions already using it daily here: https://aicompaniondesk.com",
       "url": "https://github.com/stefaniaeth2/uncensored-ai-photo-video-generator",
-      "stars": 1449,
+      "stars": 1447,
       "forks": 2,
       "language": null,
-      "updated_at": "2026-12-21T21:54:51Z"
-    },
-    {
-      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
-      "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
-      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
-      "stars": 1303,
-      "forks": 0,
-      "language": "Python",
-      "updated_at": "2026-12-22T04:14:50Z"
-    },
-    {
-      "name": "yushu-ing/MacOverseas",
-      "description": "【Mac解锁助手 / MacOverseas】原生 macOS 跨区解锁与 AI 伴侣：一键解锁 Apple 智能 / Siri 接 Claude·DeepSeek·GPT·Gemini / Apple News / 国际地图 / 私密代理 · Unlock Apple Intelligence, Any AI for Siri, Apple News & Global Maps on Mac (Liquid Glass · 中文/日本語/EN)",
-      "url": "https://github.com/yushu-ing/MacOverseas",
-      "stars": 1302,
-      "forks": 101,
-      "language": "Swift",
-      "updated_at": "2026-12-22T03:52:16Z"
-    },
-    {
-      "name": "web-casa/divemakeup",
-      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
-      "url": "https://github.com/web-casa/divemakeup",
-      "stars": 1297,
-      "forks": 89,
-      "language": "Go",
-      "updated_at": "2026-12-22T04:26:53Z"
-    },
-    {
-      "name": "arkanapatrick/AI-Waifu-Generator",
-      "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
-      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
-      "stars": 1297,
-      "forks": 1,
-      "language": "Python",
-      "updated_at": "2026-12-22T04:14:49Z"
+      "updated_at": "2026-12-22T23:12:48Z"
     },
     {
       "name": "RitOnchain/opentick",
       "description": "Open-source TradingView alternative in one native binary, written in Anthropic's Rattle. 130 KB UI, ~8 MB RAM, 0 dependencies. No signup, no API keys.",
       "url": "https://github.com/RitOnchain/opentick",
-      "stars": 1272,
-      "forks": 180,
+      "stars": 1362,
+      "forks": 188,
       "language": "HTML",
-      "updated_at": "2026-12-22T04:07:42Z"
+      "updated_at": "2026-12-23T03:29:51Z"
     },
     {
-      "name": "xzx34/PaperDraw",
-      "description": "PaperDraw is a harness for drawing the figures and tables of research papers, operated by agents such as Claude Code and Codex",
-      "url": "https://github.com/xzx34/PaperDraw",
-      "stars": 1054,
-      "forks": 61,
+      "name": "web-casa/divemakeup",
+      "description": "Open-source ~30 MB Go alternative to OpenAI Skydive for macOS 14+, Windows & Linux — real-time voice, click-through screen annotation, read-only by default, BYOK (Qwen, Gemini Live, OpenAI, Ollama) & MCP.",
+      "url": "https://github.com/web-casa/divemakeup",
+      "stars": 1350,
+      "forks": 96,
+      "language": "Go",
+      "updated_at": "2026-12-23T03:25:20Z"
+    },
+    {
+      "name": "erlansandi76/AI-Futa-Manhwa-Generator",
+      "description": "Uncensored AI futa & manhwa character generator: trans and futa-style adult characters in anime or webtoon style, with chat, pictures and short videos. 18+ only. Try it: https://dchai.in/g/github.com/tn",
+      "url": "https://github.com/erlansandi76/AI-Futa-Manhwa-Generator",
+      "stars": 1302,
+      "forks": 1,
       "language": "Python",
-      "updated_at": "2026-12-22T03:16:27Z"
+      "updated_at": "2026-12-23T01:53:52Z"
     },
     {
-      "name": "soci-art/3uFPSync-iOS",
-      "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。",
-      "url": "https://github.com/soci-art/3uFPSync-iOS",
-      "stars": 900,
-      "forks": 104,
-      "language": "Swift",
-      "updated_at": "2026-12-22T04:25:09Z"
-    },
-    {
-      "name": "xuliang2024/lowb",
-      "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
-      "url": "https://github.com/xuliang2024/lowb",
-      "stars": 894,
-      "forks": 106,
-      "language": "TypeScript",
-      "updated_at": "2026-12-22T04:23:25Z"
-    },
-    {
-      "name": "huizhi-ai/AI-IAM",
-      "description": "Enterprise Identity, RBAC & Gateway Governance for Humans and AI Agents (OIDC/JWT, Token Exchange, sk_live Keys, APISIX & MCP Gateway)",
-      "url": "https://github.com/huizhi-ai/AI-IAM",
-      "stars": 845,
-      "forks": 40,
-      "language": "Java",
-      "updated_at": "2026-12-22T03:56:33Z"
-    },
-    {
-      "name": "LEXUGE/robotic",
-      "description": "Block known Anthropic source networks",
-      "url": "https://github.com/LEXUGE/robotic",
-      "stars": 842,
-      "forks": 265,
-      "language": null,
-      "updated_at": "2026-12-22T04:23:37Z"
-    },
-    {
-      "name": "naklecha/caramel-2",
-      "description": "Caramel-2, a voice model that runs on your MacBook",
-      "url": "https://github.com/naklecha/caramel-2",
-      "stars": 833,
-      "forks": 72,
+      "name": "arkanapatrick/AI-Waifu-Generator",
+      "description": "AI waifu generator: create an anime girlfriend (or husbando) who chats, remembers you and sends pictures. Not a streaming site or API, no code needed. 18+. Start free: https://dchai.in/g/github.com/ss",
+      "url": "https://github.com/arkanapatrick/AI-Waifu-Generator",
+      "stars": 1296,
+      "forks": 1,
       "language": "Python",
-      "updated_at": "2026-12-22T04:22:29Z"
-    },
-    {
-      "name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-      "description": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行��� · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排行 · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
-      "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
-      "stars": 810,
-      "forks": 31,
-      "language": null,
-      "updated_at": "2026-12-22T04:26:48Z"
-    },
-    {
-      "name": "fundotinc/joyride",
-      "description": "Skydive foreground prototype for stock Android",
-      "url": "https://github.com/fundotinc/joyride",
-      "stars": 804,
-      "forks": 185,
-      "language": "Kotlin",
-      "updated_at": "2026-12-22T04:26:26Z"
-    },
-    {
-      "name": "jd-opensource/AnyDive",
-      "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
-      "url": "https://github.com/jd-opensource/AnyDive",
-      "stars": 699,
-      "forks": 63,
-      "language": "Python",
-      "updated_at": "2026-12-22T03:55:15Z"
+      "updated_at": "2026-12-23T01:54:04Z"
     },
     {
       "name": "whstudio123/ChipCell",
       "description": "A single-chip LTE base station on ESP32-S31. One microcontroller authenticates a test SIM and serves a web page to a phone over 4G. Tested on iPhone 16 and vivo S17t in a shielded lab.",
       "url": "https://github.com/whstudio123/ChipCell",
-      "stars": 685,
-      "forks": 134,
+      "stars": 964,
+      "forks": 189,
       "language": "C",
-      "updated_at": "2026-12-22T04:27:23Z"
+      "updated_at": "2026-12-23T03:43:40Z"
     },
     {
-      "name": "facebookincubator/origami-oss",
-      "description": "Origami Open Source Software repository. Origami Studio is Meta's macOS design and prototyping tool for turning interface ideas into interactive experiences. Its purpose is to help designers explore, demonstrate and test how a product should behave on device.",
-      "url": "https://github.com/facebookincubator/origami-oss",
-      "stars": 659,
-      "forks": 54,
-      "language": "Objective-C++",
-      "updated_at": "2026-12-22T02:17:00Z"
-    },
-    {
-      "name": "DanielOu1208/stardive",
-      "description": "Voice-driven agent that operates an iPhone in real time, running on the phone.",
-      "url": "https://github.com/DanielOu1208/stardive",
-      "stars": 624,
-      "forks": 107,
+      "name": "soci-art/3uFPSync-iOS",
+      "description": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+      "url": "https://github.com/soci-art/3uFPSync-iOS",
+      "stars": 955,
+      "forks": 116,
       "language": "Swift",
-      "updated_at": "2026-12-22T02:14:53Z"
+      "updated_at": "2026-12-23T03:33:38Z"
+    },
+    {
+      "name": "LEXUGE/robotic",
+      "description": "Block known Anthropic source networks",
+      "url": "https://github.com/LEXUGE/robotic",
+      "stars": 862,
+      "forks": 285,
+      "language": null,
+      "updated_at": "2026-12-23T03:07:23Z"
+    },
+    {
+      "name": "qybaihe/skyphone",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "url": "https://github.com/qybaihe/skyphone",
+      "stars": 824,
+      "forks": 133,
+      "language": "Rust",
+      "updated_at": "2026-12-23T03:31:54Z"
+    },
+    {
+      "name": "jd-opensource/AnyDive",
+      "description": "A unified Anything-Use Agent (AUA) framework by Joy Future Academy for real-time, interruptible voice control of computers, phones, and robots.",
+      "url": "https://github.com/jd-opensource/AnyDive",
+      "stars": 747,
+      "forks": 64,
+      "language": "JavaScript",
+      "updated_at": "2026-12-23T03:31:38Z"
+    },
+    {
+      "name": "shellus/phonelink",
+      "description": "用闲置安卓机在浏览器里接打电话、收发短信、切换 BeeSIM。Self-hosted Android calls and SMS over WebRTC.",
+      "url": "https://github.com/shellus/phonelink",
+      "stars": 718,
+      "forks": 132,
+      "language": "Java",
+      "updated_at": "2026-12-23T03:40:10Z"
+    },
+    {
+      "name": "JoasASantos/artex-arsenal-kit",
+      "description": "Complete upgrade kit for ARTEX: skills, custom tools, MCP presets, hardening rules, stealth profiles and a cross-platform installer for Windows, macOS and Linux.",
+      "url": "https://github.com/JoasASantos/artex-arsenal-kit",
+      "stars": 648,
+      "forks": 258,
+      "language": "Python",
+      "updated_at": "2026-12-23T03:16:26Z"
+    },
+    {
+      "name": "TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "description": "关键词：AI 中转 · API 中转 · GPT 中转 · 大模型 API 排行 · 中转站排行榜 · AI中转站排行榜 · 最好用的AI中转站 · 国内AI中转站排行榜 · 全网最全AI中转站 · AI中转站推荐 · 真实AI中转站 · AI中转站 · AI中转站攻略 · 满血AI中转站 · 国内用户使用GPT · 国内AI中转站 · OpenAI API Proxy 排��� · Claude API 中转 · Claude Code 中转 · Codex 中转 · Codex API 中转 · 国内无法支付 OpenAI API 怎么办 · 找 ChatGPT API 优惠 · GPT API 便宜用法 · 全球AI中转站排行榜 · 海外AI中转站推荐 · 国内好用的AI中转站 · ",
+      "url": "https://github.com/TestingSpecialist999/Global-AI-API-Gateway-Rankings",
+      "stars": 621,
+      "forks": 21,
+      "language": null,
+      "updated_at": "2026-12-23T03:19:56Z"
+    },
+    {
+      "name": "izulin/thinmatmul",
+      "description": "Thin Matrix Multiplication in O(N²) Time — Przemysław Uznański (Pathway). Paper and Lean formalization.",
+      "url": "https://github.com/izulin/thinmatmul",
+      "stars": 616,
+      "forks": 6,
+      "language": "Lean",
+      "updated_at": "2026-12-23T03:12:06Z"
+    },
+    {
+      "name": "Taichu-AI/ZDTaichu5.1-4B",
+      "description": "ZDTaichu5.1-4B: A Multimodal Foundation Model for Physical World Understanding and Long-Horizon Embodied Action",
+      "url": "https://github.com/Taichu-AI/ZDTaichu5.1-4B",
+      "stars": 600,
+      "forks": 1,
+      "language": "Python",
+      "updated_at": "2026-12-23T03:43:17Z"
+    },
+    {
+      "name": "nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+      "description": "Open-source Windows helper & patch utility fixing archive extraction hangs, long path errors, and CLI workflow bugs in WinRAR",
+      "url": "https://github.com/nyomisellers/WinRAR-Archive-Fix-Helper-v2.0.1",
+      "stars": 590,
+      "forks": 1,
+      "language": null,
+      "updated_at": "2026-12-23T03:43:57Z"
+    },
+    {
+      "name": "RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
+      "description": "Unofficial Windows fork. A Windows save editor for Cyberpunk 2077 with branching work copies, field-level comparisons and selective review of inventory changes.",
+      "url": "https://github.com/RadianPenguinBewitch/CyberCAT-SimpleGUI-Afterglow",
+      "stars": 514,
+      "forks": 83,
+      "language": null,
+      "updated_at": "2026-12-23T01:35:10Z"
+    },
+    {
+      "name": "forwardartisantell/Polling-Pulse",
+      "description": "Unofficial fork concept. A Windows gamepad timing lab with matched runs, percentile overlays and annotated exports for USB, receiver and Bluetooth comparisons.",
+      "url": "https://github.com/forwardartisantell/Polling-Pulse",
+      "stars": 513,
+      "forks": 82,
+      "language": null,
+      "updated_at": "2026-12-23T01:35:26Z"
+    },
+    {
+      "name": "RamCarrierHelix/Lumafly-Lantern",
+      "description": "Unofficial Windows fork. A Windows modpack companion for Hollow Knight with practice routes, offline readiness checks and a return plan for switching between mod sets.",
+      "url": "https://github.com/RamCarrierHelix/Lumafly-Lantern",
+      "stars": 513,
+      "forks": 83,
+      "language": null,
+      "updated_at": "2026-12-23T01:35:19Z"
+    },
+    {
+      "name": "Radianceunderspade/Converseen-Prism",
+      "description": "Unofficial Windows fork. A Windows batch image workflow with multi-size export recipes, contact-sheet proofs and filename collision checks for web and print deliverables.",
+      "url": "https://github.com/Radianceunderspade/Converseen-Prism",
+      "stars": 513,
+      "forks": 83,
+      "language": null,
+      "updated_at": "2026-12-23T01:35:22Z"
+    },
+    {
+      "name": "Rayuifortress/Stardrop-Enhanced",
+      "description": "Unofficial Windows fork. A Windows profile planner for Stardew Valley with farm-specific mod notes, co-op comparisons and reversible seasonal updates for SMAPI players.",
+      "url": "https://github.com/Rayuifortress/Stardrop-Enhanced",
+      "stars": 513,
+      "forks": 83,
+      "language": null,
+      "updated_at": "2026-12-23T01:35:15Z"
     }
   ]
 }
