@@ -1,275 +1,275 @@
 {
-  "fetched_at": "2026-12-28T03:31:04.097Z",
+  "fetched_at": "2026-12-29T05:01:50.545Z",
   "repos": [
     {
       "name": "fursonek/smooth",
       "description": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
       "url": "https://github.com/fursonek/smooth",
-      "stars": 9017,
-      "forks": 947,
+      "stars": 10925,
+      "forks": 1179,
       "language": "Rust",
-      "updated_at": "2026-12-28T03:30:52Z"
+      "updated_at": "2026-12-29T05:01:39Z"
     },
     {
       "name": "yetone/alma",
       "description": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android",
       "url": "https://github.com/yetone/alma",
-      "stars": 7088,
-      "forks": 1094,
+      "stars": 7788,
+      "forks": 1204,
       "language": "Go",
-      "updated_at": "2026-12-28T03:30:42Z"
+      "updated_at": "2026-12-29T04:57:17Z"
     },
     {
       "name": "anomalyco/bloodshot",
       "description": "A code-first film studio written in Blood",
       "url": "https://github.com/anomalyco/bloodshot",
-      "stars": 4733,
-      "forks": 243,
+      "stars": 6102,
+      "forks": 326,
       "language": "C",
-      "updated_at": "2026-12-28T03:29:25Z"
+      "updated_at": "2026-12-29T05:01:30Z"
     },
     {
       "name": "context-dot-dev/blood-browser",
       "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
       "url": "https://github.com/context-dot-dev/blood-browser",
-      "stars": 3401,
-      "forks": 234,
+      "stars": 4389,
+      "forks": 307,
       "language": "JavaScript",
-      "updated_at": "2026-12-28T03:30:33Z"
-    },
-    {
-      "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "description": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicompanionexplorer.com",
-      "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-      "stars": 3023,
-      "forks": 5,
-      "language": null,
-      "updated_at": "2026-12-28T03:28:33Z"
+      "updated_at": "2026-12-29T04:59:43Z"
     },
     {
       "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
       "description": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output quality, privacy controls, and limitations to find the right service. Full guides: https://aicompaniondesk.com/",
       "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-      "stars": 2614,
+      "stars": 2869,
       "forks": 4,
       "language": null,
-      "updated_at": "2026-12-28T01:55:18Z"
-    },
-    {
-      "name": "jualatikah/rob",
-      "description": null,
-      "url": "https://github.com/jualatikah/rob",
-      "stars": 2526,
-      "forks": 4,
-      "language": "CSS",
-      "updated_at": "2026-12-28T03:28:24Z"
-    },
-    {
-      "name": "rysana-os/ftlc",
-      "description": "FTLC is a C and C++ compiler",
-      "url": "https://github.com/rysana-os/ftlc",
-      "stars": 1691,
-      "forks": 106,
-      "language": "C++",
-      "updated_at": "2026-12-28T03:29:03Z"
-    },
-    {
-      "name": "ThornMinister31/Lossless-Scaling-Desktop",
-      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
-      "url": "https://github.com/ThornMinister31/Lossless-Scaling-Desktop",
-      "stars": 1644,
-      "forks": 1,
-      "language": "HTML",
-      "updated_at": "2026-12-28T02:43:24Z"
-    },
-    {
-      "name": "everettjf/PocketNT",
-      "description": "A user-mode NT kernel that runs Windows on ARM64 programs natively on Android: no VM, no translation, no JIT.",
-      "url": "https://github.com/everettjf/PocketNT",
-      "stars": 1346,
-      "forks": 92,
-      "language": "C++",
-      "updated_at": "2026-12-28T03:30:22Z"
-    },
-    {
-      "name": "cihataykas/talktofit-3d-exercises",
-      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
-      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
-      "stars": 1346,
-      "forks": 217,
-      "language": "Python",
-      "updated_at": "2026-12-28T03:28:34Z"
-    },
-    {
-      "name": "khang99kl/ai-pentest",
-      "description": "AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。",
-      "url": "https://github.com/khang99kl/ai-pentest",
-      "stars": 1245,
-      "forks": 17,
-      "language": "Python",
-      "updated_at": "2026-12-28T01:56:09Z"
-    },
-    {
-      "name": "adaptyteam/paywall-expert",
-      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
-      "url": "https://github.com/adaptyteam/paywall-expert",
-      "stars": 1239,
-      "forks": 77,
-      "language": "Python",
-      "updated_at": "2026-12-27T19:40:51Z"
-    },
-    {
-      "name": "brocketdesign/cat-cursor",
-      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
-      "url": "https://github.com/brocketdesign/cat-cursor",
-      "stars": 1180,
-      "forks": 220,
-      "language": "Swift",
-      "updated_at": "2026-12-28T03:30:45Z"
+      "updated_at": "2026-12-29T05:00:08Z"
     },
     {
       "name": "LiteLoaderCC/LiteloaderCC",
       "description": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯",
       "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
-      "stars": 1163,
-      "forks": 155,
+      "stars": 2620,
+      "forks": 284,
       "language": "JavaScript",
-      "updated_at": "2026-12-28T03:30:54Z"
+      "updated_at": "2026-12-29T05:01:45Z"
     },
     {
       "name": "canaone-ca/canada-one",
       "description": "Explore nine mini apps for life in Canada, with English and Russian guides to transit, weather and local services.",
       "url": "https://github.com/canaone-ca/canada-one",
-      "stars": 1114,
-      "forks": 3,
+      "stars": 1958,
+      "forks": 4,
       "language": "JavaScript",
-      "updated_at": "2026-12-28T03:30:00Z"
+      "updated_at": "2026-12-29T03:28:43Z"
     },
     {
-      "name": "Symbolia-Assurance/hybrid-cls-v2",
-      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
-      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
-      "stars": 1092,
-      "forks": 105,
+      "name": "rysana-os/ftlc",
+      "description": "FTLC is a C and C++ compiler",
+      "url": "https://github.com/rysana-os/ftlc",
+      "stars": 1951,
+      "forks": 122,
+      "language": "C++",
+      "updated_at": "2026-12-29T04:38:04Z"
+    },
+    {
+      "name": "everettjf/PocketNT",
+      "description": "Run Windows programs on Android without a virtual machine: ARM64 natively, x64 and 32-bit x86 with Windows' own translator. A user-mode NT kernel.",
+      "url": "https://github.com/everettjf/PocketNT",
+      "stars": 1810,
+      "forks": 128,
+      "language": "C++",
+      "updated_at": "2026-12-29T05:01:13Z"
+    },
+    {
+      "name": "brocketdesign/cat-cursor",
+      "description": "Your Mac's pointer, replaced by an animated cat (or fox, or bunny). Make your own style.",
+      "url": "https://github.com/brocketdesign/cat-cursor",
+      "stars": 1527,
+      "forks": 273,
+      "language": "Swift",
+      "updated_at": "2026-12-29T05:00:55Z"
+    },
+    {
+      "name": "cihataykas/talktofit-3d-exercises",
+      "description": "680 exercises in 3D on a male and a female body, with players for the web, iPhone and Android.",
+      "url": "https://github.com/cihataykas/talktofit-3d-exercises",
+      "stars": 1497,
+      "forks": 258,
       "language": "Python",
-      "updated_at": "2026-12-28T03:14:53Z"
+      "updated_at": "2026-12-29T04:24:13Z"
+    },
+    {
+      "name": "adaptyteam/paywall-expert",
+      "description": "Claude Code skill for paywall and pricing decisions: ship, hold or roll back, with the money behind it.",
+      "url": "https://github.com/adaptyteam/paywall-expert",
+      "stars": 1262,
+      "forks": 77,
+      "language": "Python",
+      "updated_at": "2026-12-29T04:37:58Z"
     },
     {
       "name": "imetn/homelab-os",
       "description": "OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways",
       "url": "https://github.com/imetn/homelab-os",
-      "stars": 1021,
-      "forks": 95,
+      "stars": 1150,
+      "forks": 117,
       "language": "Go",
-      "updated_at": "2026-12-28T03:19:20Z"
+      "updated_at": "2026-12-29T04:11:26Z"
+    },
+    {
+      "name": "Symbolia-Assurance/hybrid-cls-v2",
+      "description": "Efficient KV-Cache & Fast-Weight Prefill for coding and language",
+      "url": "https://github.com/Symbolia-Assurance/hybrid-cls-v2",
+      "stars": 1118,
+      "forks": 108,
+      "language": "Python",
+      "updated_at": "2026-12-29T04:23:44Z"
     },
     {
       "name": "Revealer-team/Terminus",
       "description": null,
       "url": "https://github.com/Revealer-team/Terminus",
-      "stars": 983,
-      "forks": 354,
+      "stars": 1083,
+      "forks": 379,
       "language": "Objective-C",
-      "updated_at": "2026-12-28T03:16:19Z"
+      "updated_at": "2026-12-29T05:00:26Z"
     },
     {
-      "name": "erfanzar/inferrax",
-      "description": "Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM",
-      "url": "https://github.com/erfanzar/inferrax",
-      "stars": 971,
-      "forks": 72,
-      "language": "Rust",
-      "updated_at": "2026-12-28T03:24:46Z"
-    },
-    {
-      "name": "ConnorAILaurent/PawMuse",
-      "description": "🐾 PawMuse 爪语 v2.2.4 — 40 款 3D/2D 活体键鼠同步桌宠 × 47 首 Yamaha C5 四手联弹 × 318px 苹果磨砂悬浮坞与信使递信 × 原生神经人声 & 灵笺轻记 × 4 席真 3D 同居小屋（macOS / Windows / Web · 0 字节本地隐私）",
-      "url": "https://github.com/ConnorAILaurent/PawMuse",
-      "stars": 804,
-      "forks": 38,
-      "language": null,
-      "updated_at": "2026-12-28T02:47:18Z"
-    },
-    {
-      "name": "gwevans/skills",
-      "description": "Skills for coding agents",
-      "url": "https://github.com/gwevans/skills",
-      "stars": 793,
-      "forks": 31,
-      "language": null,
-      "updated_at": "2026-12-28T03:20:08Z"
-    },
-    {
-      "name": "geliatikah/solara",
+      "name": "geliatikah/robrun",
       "description": "Powerful, free utility designed for enhancing your experience across popular titles on multiple platforms.",
-      "url": "https://github.com/geliatikah/solara",
-      "stars": 732,
-      "forks": 2,
+      "url": "https://github.com/geliatikah/robrun",
+      "stars": 1057,
+      "forks": 6,
       "language": "CSS",
-      "updated_at": "2026-12-28T01:55:17Z"
+      "updated_at": "2026-12-29T04:37:19Z"
     },
     {
-      "name": "context-dot-dev/slopsans",
-      "description": "An OpenType font that underlines AI clichés as you type. Try it locally in your browser.",
-      "url": "https://github.com/context-dot-dev/slopsans",
-      "stars": 720,
-      "forks": 22,
-      "language": "Python",
-      "updated_at": "2026-12-28T03:09:55Z"
+      "name": "Lavenderbytreat/Lossless-Scaling-Desktop",
+      "description": "Lossless Scaling is a versatile application for resizing images and videos without quality loss, supporting multiple formats and algorithms while ensuring clarity at any resolution across platforms",
+      "url": "https://github.com/Lavenderbytreat/Lossless-Scaling-Desktop",
+      "stars": 1043,
+      "forks": 0,
+      "language": "HTML",
+      "updated_at": "2026-12-28T18:13:16Z"
     },
     {
-      "name": "ashhart/HKV",
-      "description": "HorizonKV",
-      "url": "https://github.com/ashhart/HKV",
-      "stars": 719,
-      "forks": 74,
-      "language": "Python",
-      "updated_at": "2026-12-28T03:14:26Z"
+      "name": "AgentlyLabs/OpenFactory",
+      "description": "The open standard for AI factories, running on the AI plans you already pay for. Connect Claude Code, Codex, Grok and more in one terminal: one AI builds, another reviews, and you make the decisions.",
+      "url": "https://github.com/AgentlyLabs/OpenFactory",
+      "stars": 968,
+      "forks": 121,
+      "language": "JavaScript",
+      "updated_at": "2026-12-29T04:51:28Z"
     },
     {
       "name": "zeeekh35k/deepseek-pojia",
       "description": "deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。",
       "url": "https://github.com/zeeekh35k/deepseek-pojia",
-      "stars": 715,
-      "forks": 18,
+      "stars": 961,
+      "forks": 32,
       "language": "Python",
-      "updated_at": "2026-12-28T02:59:09Z"
+      "updated_at": "2026-12-29T04:17:11Z"
     },
     {
-      "name": "Reukix/Reloc2",
-      "description": "Reloc (SSL By Pass): CVE-2026-114015 + Apple network location rewriting proxy",
-      "url": "https://github.com/Reukix/Reloc2",
-      "stars": 694,
-      "forks": 187,
-      "language": "Go",
-      "updated_at": "2026-12-28T02:54:59Z"
+      "name": "devzeroo/PacketTriage",
+      "description": "See what is wrong with your network, from a PCAP. More than 300 signatures for troubleshooting and DFIR, root cause, investigation graph, world map of the traffic, asset inventory, incident timeline, topology and before/after comparison. Runs entirely in your browser.",
+      "url": "https://github.com/devzeroo/PacketTriage",
+      "stars": 950,
+      "forks": 20,
+      "language": "JavaScript",
+      "updated_at": "2026-12-29T05:01:49Z"
+    },
+    {
+      "name": "andrewtdiz/anime-pilot",
+      "description": "An anime character built from code in Clay Engine",
+      "url": "https://github.com/andrewtdiz/anime-pilot",
+      "stars": 934,
+      "forks": 99,
+      "language": "TypeScript",
+      "updated_at": "2026-12-29T04:57:01Z"
+    },
+    {
+      "name": "zhinea/tinydroid",
+      "description": "An entire Android emulator in 50 MB of RAM. Runs Android 11 apps in one process, without a virtual machine, on Windows, Linux and in the browser.",
+      "url": "https://github.com/zhinea/tinydroid",
+      "stars": 856,
+      "forks": 115,
+      "language": "C",
+      "updated_at": "2026-12-29T05:01:02Z"
     },
     {
       "name": "perfree/deskglaze",
       "description": null,
       "url": "https://github.com/perfree/deskglaze",
-      "stars": 674,
-      "forks": 62,
+      "stars": 829,
+      "forks": 80,
       "language": "Rust",
-      "updated_at": "2026-12-28T03:30:56Z"
+      "updated_at": "2026-12-29T04:38:45Z"
+    },
+    {
+      "name": "ashhart/HKV",
+      "description": "HorizonKV",
+      "url": "https://github.com/ashhart/HKV",
+      "stars": 783,
+      "forks": 79,
+      "language": "Python",
+      "updated_at": "2026-12-29T04:35:12Z"
+    },
+    {
+      "name": "Het-Bhavsar/loop0",
+      "description": "An open wrist band with no screen: pulse light, ECG, motion and skin temperature, with your raw data. Boards, case, firmware and SDK.",
+      "url": "https://github.com/Het-Bhavsar/loop0",
+      "stars": 730,
+      "forks": 134,
+      "language": "C",
+      "updated_at": "2026-12-29T04:45:00Z"
+    },
+    {
+      "name": "Ping-2o/lara-f2",
+      "description": "lara customization toolbox ported to the ANE kernel R/W exploit.",
+      "url": "https://github.com/Ping-2o/lara-f2",
+      "stars": 727,
+      "forks": 124,
+      "language": "Objective-C",
+      "updated_at": "2026-12-29T05:00:32Z"
     },
     {
       "name": "zidhuship/silvex",
-      "description": "A game launcher for Apple Silicon with 1080p presets, 60 Hz frame generation and steady sound",
+      "description": "A game launcher for Apple Silicon.",
       "url": "https://github.com/zidhuship/silvex",
-      "stars": 666,
-      "forks": 50,
+      "stars": 704,
+      "forks": 54,
       "language": "Swift",
-      "updated_at": "2026-12-28T02:27:54Z"
+      "updated_at": "2026-12-29T04:50:01Z"
     },
     {
-      "name": "OnlyTerp/TerpPilot",
-      "description": "Talk to your PC. It does the rest. Open source voice assistant that uses your Windows apps with you.",
-      "url": "https://github.com/OnlyTerp/TerpPilot",
-      "stars": 665,
-      "forks": 86,
-      "language": "Python",
-      "updated_at": "2026-12-28T02:23:48Z"
+      "name": "sherwinvishesh/bungee",
+      "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "url": "https://github.com/sherwinvishesh/bungee",
+      "stars": 695,
+      "forks": 112,
+      "language": "TypeScript",
+      "updated_at": "2026-12-29T04:02:04Z"
+    },
+    {
+      "name": "AliSharjeell/BUADive",
+      "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "url": "https://github.com/AliSharjeell/BUADive",
+      "stars": 685,
+      "forks": 105,
+      "language": "Rust",
+      "updated_at": "2026-12-29T05:00:21Z"
+    },
+    {
+      "name": "EddizEge/nobody",
+      "description": "A man who does not exist, drawn live in your browser. Pull his cheek, splash him, make it snow, or drag him from 8 to 90. TypeScript, WebGPU and Web Audio: no image files, no 3D scans.",
+      "url": "https://github.com/EddizEge/nobody",
+      "stars": 674,
+      "forks": 112,
+      "language": "TypeScript",
+      "updated_at": "2026-12-29T04:58:14Z"
     }
   ]
 }
